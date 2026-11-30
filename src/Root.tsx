@@ -4,6 +4,10 @@ import { BaloonFace } from "./animations/BaloonFace";
 import { FirecrackerCalendar } from "./animations/FirecrackerCalendar";
 import { Petasan } from "./animations/Petasan";
 import { TripleBaloon } from "./animations/TripleBaloon";
+import { Botol } from "./animations/Botol";
+import { GelasCheers } from "./animations/GelasCheers";
+import { LampuDisko } from "./animations/LampuDisko";
+import { PetasanGantung } from "./animations/PetasanGantung";
 import { Hourglass } from "./animations/Hourglass";
 import { NewYearCap } from "./animations/NewYearCap";
 import { NewYearDrink } from "./animations/NewYearDrink";
@@ -126,6 +130,42 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="TripleBaloon"
         component={TripleBaloon}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Botol"
+        component={Botol}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="GelasCheers"
+        component={GelasCheers}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="LampuDisko"
+        component={LampuDisko}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="PetasanGantung"
+        component={PetasanGantung}
         durationInFrames={240} // 8 detik, loop
         fps={FPS}
         width={WIDTH}

@@ -9,6 +9,7 @@ const ids = [
   "Hourglass", "NewYearCap", "NewYearDrink", "NewYearGift",
   "NewYearHat", "NewYearMask", "NewYearStar", "StarGlasses",
   "FirecrackerCalendar", "Petasan", "TripleBaloon", "BaloonFace",
+  "Botol", "GelasCheers", "LampuDisko", "PetasanGantung",
 ];
 
 mkdirSync("out", { recursive: true });

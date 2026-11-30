@@ -18,6 +18,10 @@ Animasi 4K (3840x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), di
 | `Petasan` | 8 dtk | ya | petasan melompat tiap 2 dtk dan bergetar, sinar api meletus saat mendarat, percikan berkedip |
 | `TripleBaloon` | 8 dtk | ya | tiga balon melayang dan berayun dari simpul pita, tali ikut bergerak, kilau berdenyut |
 | `BaloonFace` | 8 dtk | ya | dua balon berwajah melayang, berkedip bergantian, mulut tertawa, ekor tali dan pita bergoyang |
+| `Botol` | 8 dtk | ya | botol bergoyang di titik tumpunya seperti dituang, cincin di leher berputar, percikan berkedip |
+| `GelasCheers` | 8 dtk | ya | dua gelas condong ke tengah dan berdenting dua kali per loop, percikan muncul tiap dentingan |
+| `LampuDisko` | 8 dtk | ya | bola disko berayun dari kaitnya dan berputar satu putaran per loop, bintang kilau berkedip |
+| `PetasanGantung` | 8 dtk | ya | rangkaian petasan berayun dari simpul tali, tiap petasan bergoyang beda fase, percikan berkedip |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
@@ -45,7 +49,7 @@ Panduan spesifikasi dan strategi microstock ada di [docs/microstock.md](docs/mic
 
 ## Struktur
 
-- `public/svg/animated/` — SVG yang sudah dianimasikan (12 objek, semua yang ada di tabel di atas)
+- `public/svg/animated/` — SVG yang sudah dianimasikan (16 objek, semua yang ada di tabel di atas)
 - `public/svg/pending/` — SVG yang belum dianimasikan (saat ini kosong)
 - `src/svg/` — SVG yang sudah diubah jadi komponen per bagian (dibuat otomatis)
 - `src/animations/` — animasi per objek
