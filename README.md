@@ -20,7 +20,7 @@ Animasi 4K (3840x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), di
 | `BaloonFace` | 8 dtk | ya | dua balon berwajah melayang, berkedip bergantian, mulut tertawa, ekor tali dan pita bergoyang |
 | `Botol` | 8 dtk | ya | botol bergoyang di titik tumpunya seperti dituang, cincin di leher berputar, percikan berkedip |
 | `GelasCheers` | 8 dtk | ya | dua gelas condong ke tengah dan berdenting dua kali per loop, percikan muncul tiap dentingan |
-| `LampuDisko` | 8 dtk | ya | bola disko diam dengan naik-turun halus, kilau putih berjalan di permukaan, ubin menyala acak, bintik cahaya berputar di latar, halo berdenyut |
+| `LampuDisko` | 8 dtk | ya | bola disko diam dengan naik-turun halus, kilau putih berjalan di permukaan, ubin menyala acak |
 | `PetasanGantung` | 8 dtk | ya | rangkaian petasan berayun dari simpul tali, tiap petasan bergoyang beda fase, percikan berkedip |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
