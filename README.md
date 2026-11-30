@@ -22,11 +22,17 @@ Animasi 4K (3840x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), di
 | `GelasCheers` | 8 dtk | ya | dua gelas condong ke tengah dan berdenting dua kali per loop, percikan muncul tiap dentingan |
 | `LampuDisko` | 8 dtk | ya | bola disko diam dengan naik-turun halus, kilau putih berjalan di permukaan, ubin menyala acak |
 | `PetasanGantung` | 8 dtk | ya | rangkaian petasan berayun dari simpul tali, tiap petasan bergoyang beda fase, percikan berkedip |
+| `Terompet` | 8 dtk | ya | terompet bergoyang di pangkalnya, mulut mengembang dua kali per loop seperti ditiup, percikan keluar |
+| `Jam` | 8 dtk | ya | jam bergoyang halus, jarum menit berputar dua kali dan jarum jam sekali per loop, kilau percikan berkedip |
+| `PartyBlow` | 8 dtk | ya | peniup bergoyang di ujung mulutnya, tiga pita kecil melayang naik-turun dengan fase berbeda |
+| `Permen` | 8 dtk | ya | permen melayang naik-turun dan berputar pelan, kedua pembungkusnya berkibar |
+| `PetasanLuncur` | 8 dtk | ya | petasan gemetar seperti akan diluncurkan, kepalanya bergoyang, percikan meletus dua kali per loop |
+| `Pita` | 8 dtk | ya | simpul pita bergoyang pelan, kedua ekor pita melambai berlawanan arah, lingkaran simpul berdenyut |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
 - `background`: nilai CSS (gradasi/warna), atau `transparent` untuk alpha
-- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, dan `PetasanGantung` karena semuanya menggantung atau melayang
+- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, dan `Pita` karena semuanya menggantung atau melayang
 
 ## Mulai
 

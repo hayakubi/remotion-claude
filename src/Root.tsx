@@ -8,6 +8,12 @@ import { Botol } from "./animations/Botol";
 import { GelasCheers } from "./animations/GelasCheers";
 import { LampuDisko } from "./animations/LampuDisko";
 import { PetasanGantung } from "./animations/PetasanGantung";
+import { Terompet } from "./animations/Terompet";
+import { Jam } from "./animations/Jam";
+import { PartyBlow } from "./animations/PartyBlow";
+import { Permen } from "./animations/Permen";
+import { PetasanLuncur } from "./animations/PetasanLuncur";
+import { Pita } from "./animations/Pita";
 import { Hourglass } from "./animations/Hourglass";
 import { NewYearCap } from "./animations/NewYearCap";
 import { NewYearDrink } from "./animations/NewYearDrink";
@@ -166,6 +172,60 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="PetasanGantung"
         component={PetasanGantung}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Terompet"
+        component={Terompet}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Jam"
+        component={Jam}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="PartyBlow"
+        component={PartyBlow}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Permen"
+        component={Permen}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="PetasanLuncur"
+        component={PetasanLuncur}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Pita"
+        component={Pita}
         durationInFrames={240} // 8 detik, loop
         fps={FPS}
         width={WIDTH}
