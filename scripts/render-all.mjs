@@ -12,6 +12,7 @@ const ids = [
   "Botol", "GelasCheers", "LampuDisko", "PetasanGantung",
   "Terompet", "Jam", "PartyBlow", "Permen", "PetasanLuncur", "Pita",
   "Tomat", "Paprika", "Radish", "Terong", "Wortel",
+  "Kol", "Kentang", "Timun", "Ubiungu", "Brokoli",
 ];
 
 mkdirSync("out", { recursive: true });

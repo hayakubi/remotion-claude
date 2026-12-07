@@ -33,11 +33,16 @@ Animasi 4K (3840x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), di
 | `Radish` | 8 dtk | ya | radish bernapas pelan, daun-daunnya berayun dari pangkalnya dengan fase berbeda, kilau berkedip |
 | `Terong` | 8 dtk | ya | terong bergoyang pelan dari tangkainya, kepala daunnya melambai, mata berkedip dua kali per loop |
 | `Wortel` | 8 dtk | ya | wortel bergoyang pelan dari daunnya, tiga helai daun berayun dengan fase berbeda, mata berkedip |
+| `Kol` | 8 dtk | ya | kepala kol bernapas pelan, daun luar dan dalam berayun berlawanan arah, mata berkedip dua kali per loop |
+| `Kentang` | 8 dtk | ya | kentang bergoyang pelan seperti menggelinding di tempat, kilau berdenyut, mata berkedip dua kali per loop |
+| `Timun` | 8 dtk | ya | timun berayun pelan dari ujung tangkainya, tangkai ikut melambai, mata berkedip dua kali per loop |
+| `Ubiungu` | 8 dtk | ya | ubi bergoyang pelan, ujung kuningnya ikut bergerak, kilau berkedip, mata berkedip dua kali per loop |
+| `Brokoli` | 8 dtk | ya | kepala depan dan belakang naik-turun dengan fase berlawanan, batang bergoyang pelan, mata berkedip dua kali per loop |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
 - `background`: nilai CSS (gradasi/warna), atau `transparent` untuk alpha
-- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, dan `Wortel` karena semuanya melayang atau menggantung
+- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, `Wortel`, `Kol`, `Kentang`, `Timun`, `Ubiungu`, dan `Brokoli` karena semuanya melayang atau menggantung
 
 ## Mulai
 

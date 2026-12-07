@@ -19,6 +19,11 @@ import { Paprika } from "./animations/Paprika";
 import { Radish } from "./animations/Radish";
 import { Terong } from "./animations/Terong";
 import { Wortel } from "./animations/Wortel";
+import { Kol } from "./animations/Kol";
+import { Kentang } from "./animations/Kentang";
+import { Timun } from "./animations/Timun";
+import { Ubiungu } from "./animations/Ubiungu";
+import { Brokoli } from "./animations/Brokoli";
 import { Hourglass } from "./animations/Hourglass";
 import { NewYearCap } from "./animations/NewYearCap";
 import { NewYearDrink } from "./animations/NewYearDrink";
@@ -276,6 +281,51 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="Wortel"
         component={Wortel}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Kol"
+        component={Kol}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Kentang"
+        component={Kentang}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Timun"
+        component={Timun}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Ubiungu"
+        component={Ubiungu}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Brokoli"
+        component={Brokoli}
         durationInFrames={240} // 8 detik, loop
         fps={FPS}
         width={WIDTH}
