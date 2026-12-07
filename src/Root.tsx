@@ -14,6 +14,11 @@ import { PartyBlow } from "./animations/PartyBlow";
 import { Permen } from "./animations/Permen";
 import { PetasanLuncur } from "./animations/PetasanLuncur";
 import { Pita } from "./animations/Pita";
+import { Tomat } from "./animations/Tomat";
+import { Paprika } from "./animations/Paprika";
+import { Radish } from "./animations/Radish";
+import { Terong } from "./animations/Terong";
+import { Wortel } from "./animations/Wortel";
 import { Hourglass } from "./animations/Hourglass";
 import { NewYearCap } from "./animations/NewYearCap";
 import { NewYearDrink } from "./animations/NewYearDrink";
@@ -226,6 +231,51 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="Pita"
         component={Pita}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Tomat"
+        component={Tomat}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Paprika"
+        component={Paprika}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Radish"
+        component={Radish}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Terong"
+        component={Terong}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Wortel"
+        component={Wortel}
         durationInFrames={240} // 8 detik, loop
         fps={FPS}
         width={WIDTH}

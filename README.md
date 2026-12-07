@@ -28,11 +28,16 @@ Animasi 4K (3840x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), di
 | `Permen` | 8 dtk | ya | permen melayang naik-turun dan berputar pelan, kedua pembungkusnya berkibar |
 | `PetasanLuncur` | 8 dtk | ya | petasan gemetar seperti akan diluncurkan, kepalanya bergoyang, percikan meletus dua kali per loop |
 | `Pita` | 8 dtk | ya | simpul pita bergoyang pelan, kedua ekor pita melambai berlawanan arah, lingkaran simpul berdenyut |
+| `Tomat` | 8 dtk | ya | tomat bernapas pelan dari dasarnya, tangkai daun bergoyang, kilau berdenyut, mata berkedip dua kali per loop |
+| `Paprika` | 8 dtk | ya | paprika bernapas pelan, batangnya bergoyang seperti ditiup angin, mata berkedip dua kali per loop |
+| `Radish` | 8 dtk | ya | radish bernapas pelan, daun-daunnya berayun dari pangkalnya dengan fase berbeda, kilau berkedip |
+| `Terong` | 8 dtk | ya | terong bergoyang pelan dari tangkainya, kepala daunnya melambai, mata berkedip dua kali per loop |
+| `Wortel` | 8 dtk | ya | wortel bergoyang pelan dari daunnya, tiga helai daun berayun dengan fase berbeda, mata berkedip |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
 - `background`: nilai CSS (gradasi/warna), atau `transparent` untuk alpha
-- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, dan `Pita` karena semuanya menggantung atau melayang
+- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, dan `Wortel` karena semuanya melayang atau menggantung
 
 ## Mulai
 

@@ -11,6 +11,7 @@ const ids = [
   "FirecrackerCalendar", "Petasan", "TripleBaloon", "BaloonFace",
   "Botol", "GelasCheers", "LampuDisko", "PetasanGantung",
   "Terompet", "Jam", "PartyBlow", "Permen", "PetasanLuncur", "Pita",
+  "Tomat", "Paprika", "Radish", "Terong", "Wortel",
 ];
 
 mkdirSync("out", { recursive: true });
