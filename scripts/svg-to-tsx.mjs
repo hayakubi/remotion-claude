@@ -81,7 +81,10 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg"))) {
 
   const svg = parse(src).children.find((c) => c.tag === "svg");
   const defs = svg.children.find((c) => c.tag === "defs");
-  const parts = svg.children.filter((c) => c.tag && c.tag !== "defs" && c.tag !== "title" && attrOf(c, "id"));
+  // Jika root hanya berisi satu <g> tanpa id (grup pembungkus ber-clip), anak-anaknya dianggap tingkat-atas.
+  const topEls = svg.children.filter((c) => c.tag && c.tag !== "defs" && c.tag !== "title");
+  const scope = topEls.length === 1 && topEls[0].tag === "g" && !attrOf(topEls[0], "id") ? topEls[0] : svg;
+  const parts = scope.children.filter((c) => c.tag && c.tag !== "defs" && c.tag !== "title" && attrOf(c, "id"));
 
   const partLines = [];
   const innerLines = [];
@@ -117,6 +120,11 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg"))) {
     }
   };
   parts.forEach((p) => addKids(p, camel(attrOf(p, "id"))));
+  // Anak tanpa id di dalam grup pembungkus (urutannya dipertahankan), agar tidak hilang saat grup dibuka.
+  if (scope !== svg) {
+    const anon = scope.children.filter((c) => c.tag && c.tag !== "title" && !attrOf(c, "id"));
+    if (anon.length) kidsLines.push(`  root: [\n${anon.map((c) => `    (\n${ser(c, "      ")}\n    ),`).join("\n")}\n  ],`);
+  }
   for (const n of nestedNodes) {
     let key = camel(attrOf(n, "id"));
     for (let i = 2; used.has(key); i++) key = camel(attrOf(n, "id")) + i;

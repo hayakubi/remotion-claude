@@ -38,11 +38,14 @@ Animasi 4K (3840x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), di
 | `Timun` | 8 dtk | ya | timun berayun pelan dari ujung tangkainya, tangkai ikut melambai, mata berkedip dua kali per loop |
 | `Ubiungu` | 8 dtk | ya | ubi bergoyang pelan, ujung kuningnya ikut bergerak, kilau berkedip, mata berkedip dua kali per loop |
 | `Brokoli` | 8 dtk | ya | kepala depan dan belakang naik-turun dengan fase berlawanan, batang bergoyang pelan, mata berkedip dua kali per loop |
+| `Cabai` | 8 dtk | ya | cabai bergoyang pelan, tangkainya melambai berlawanan arah, kilau berdenyut, mata berkedip dua kali per loop |
+| `BawangBombai` | 8 dtk | ya | umbi bernapas pelan, akar dan tunas bergoyang dengan fase berbeda, mata berkedip dua kali per loop |
+| `BawangPutih` | 8 dtk | ya | umbi bernapas pelan, lapisan depannya bergoyang ringan, mata berkedip dua kali per loop |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
 - `background`: nilai CSS (gradasi/warna), atau `transparent` untuk alpha
-- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, `Wortel`, `Kol`, `Kentang`, `Timun`, `Ubiungu`, dan `Brokoli` karena semuanya melayang atau menggantung
+- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, `Wortel`, `Kol`, `Kentang`, `Timun`, `Ubiungu`, `Brokoli`, `Cabai`, `BawangBombai`, dan `BawangPutih` karena semuanya melayang atau menggantung
 
 ## Mulai
 

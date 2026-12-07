@@ -24,6 +24,9 @@ import { Kentang } from "./animations/Kentang";
 import { Timun } from "./animations/Timun";
 import { Ubiungu } from "./animations/Ubiungu";
 import { Brokoli } from "./animations/Brokoli";
+import { Cabai } from "./animations/Cabai";
+import { BawangBombai } from "./animations/BawangBombai";
+import { BawangPutih } from "./animations/BawangPutih";
 import { Hourglass } from "./animations/Hourglass";
 import { NewYearCap } from "./animations/NewYearCap";
 import { NewYearDrink } from "./animations/NewYearDrink";
@@ -326,6 +329,33 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="Brokoli"
         component={Brokoli}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="Cabai"
+        component={Cabai}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="BawangBombai"
+        component={BawangBombai}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={defaultProps}
+      />
+      <Composition
+        id="BawangPutih"
+        component={BawangPutih}
         durationInFrames={240} // 8 detik, loop
         fps={FPS}
         width={WIDTH}
