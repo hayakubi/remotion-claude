@@ -36,6 +36,7 @@ import { NewYearMask } from "./animations/NewYearMask";
 import { NewYearStar } from "./animations/NewYearStar";
 import { StarGlasses } from "./animations/StarGlasses";
 import { DEFAULT_BACKGROUND } from "./utils";
+import { BACKGROUNDS } from "./backgrounds";
 
 // 4K UHD landscape, 30 fps (diterima Shutterstock, Adobe Stock, Envato, Storyblocks).
 const WIDTH = 3840;
@@ -54,7 +55,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Hourglass"] }}
       />
       <Composition
         id="NewYearCap"
@@ -63,7 +64,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["NewYearCap"] }}
       />
       <Composition
         id="NewYearDrink"
@@ -72,7 +73,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["NewYearDrink"] }}
       />
       <Composition
         id="NewYearGift"
@@ -81,7 +82,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["NewYearGift"] }}
       />
       <Composition
         id="NewYearHat"
@@ -90,7 +91,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["NewYearHat"] }}
       />
       <Composition
         id="NewYearMask"
@@ -99,7 +100,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["NewYearMask"] }}
       />
       <Composition
         id="NewYearStar"
@@ -108,7 +109,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["NewYearStar"] }}
       />
       <Composition
         id="StarGlasses"
@@ -117,7 +118,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["StarGlasses"] }}
       />
       <Composition
         id="BaloonFace"
@@ -126,7 +127,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["BaloonFace"] }}
       />
       <Composition
         id="FirecrackerCalendar"
@@ -135,7 +136,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["FirecrackerCalendar"] }}
       />
       <Composition
         id="Petasan"
@@ -144,7 +145,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Petasan"] }}
       />
       <Composition
         id="TripleBaloon"
@@ -153,7 +154,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["TripleBaloon"] }}
       />
       <Composition
         id="Botol"
@@ -162,7 +163,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Botol"] }}
       />
       <Composition
         id="GelasCheers"
@@ -171,7 +172,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["GelasCheers"] }}
       />
       <Composition
         id="LampuDisko"
@@ -180,7 +181,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["LampuDisko"] }}
       />
       <Composition
         id="PetasanGantung"
@@ -189,7 +190,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["PetasanGantung"] }}
       />
       <Composition
         id="Terompet"
@@ -198,7 +199,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Terompet"] }}
       />
       <Composition
         id="Jam"
@@ -207,7 +208,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Jam"] }}
       />
       <Composition
         id="PartyBlow"
@@ -216,7 +217,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["PartyBlow"] }}
       />
       <Composition
         id="Permen"
@@ -225,7 +226,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Permen"] }}
       />
       <Composition
         id="PetasanLuncur"
@@ -234,7 +235,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["PetasanLuncur"] }}
       />
       <Composition
         id="Pita"
@@ -243,7 +244,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Pita"] }}
       />
       <Composition
         id="Tomat"
@@ -252,7 +253,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Tomat"] }}
       />
       <Composition
         id="Paprika"
@@ -261,7 +262,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Paprika"] }}
       />
       <Composition
         id="Radish"
@@ -270,7 +271,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Radish"] }}
       />
       <Composition
         id="Terong"
@@ -279,7 +280,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Terong"] }}
       />
       <Composition
         id="Wortel"
@@ -288,7 +289,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Wortel"] }}
       />
       <Composition
         id="Kol"
@@ -297,7 +298,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Kol"] }}
       />
       <Composition
         id="Kentang"
@@ -306,7 +307,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Kentang"] }}
       />
       <Composition
         id="Timun"
@@ -315,7 +316,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Timun"] }}
       />
       <Composition
         id="Ubiungu"
@@ -324,7 +325,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Ubiungu"] }}
       />
       <Composition
         id="Brokoli"
@@ -333,7 +334,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Brokoli"] }}
       />
       <Composition
         id="Cabai"
@@ -342,7 +343,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["Cabai"] }}
       />
       <Composition
         id="BawangBombai"
@@ -351,7 +352,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["BawangBombai"] }}
       />
       <Composition
         id="BawangPutih"
@@ -360,7 +361,7 @@ export const RemotionRoot: React.FC = () => {
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
-        defaultProps={defaultProps}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["BawangPutih"] }}
       />
     </>
   );

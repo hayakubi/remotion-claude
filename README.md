@@ -45,6 +45,7 @@ Animasi 4K (3840x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), di
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
 - `background`: nilai CSS (gradasi/warna), atau `transparent` untuk alpha
+- Latar tiap komposisi: `src/backgrounds.ts`, dibuat otomatis dari warna dominan SVG oleh `scripts/make-backgrounds.mjs`. Jalankan ulang script itu setelah menambah objek baru, lalu pasang latarnya di `Root.tsx` (`defaultProps`).
 - `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, `Wortel`, `Kol`, `Kentang`, `Timun`, `Ubiungu`, `Brokoli`, `Cabai`, `BawangBombai`, dan `BawangPutih` karena semuanya melayang atau menggantung
 
 ## Mulai
