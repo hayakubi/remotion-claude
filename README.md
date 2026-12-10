@@ -41,12 +41,17 @@ Animasi 4K (3840x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), di
 | `Cabai` | 8 dtk | ya | cabai bergoyang pelan, tangkainya melambai berlawanan arah, kilau berdenyut, mata berkedip dua kali per loop |
 | `BawangBombai` | 8 dtk | ya | umbi bernapas pelan, akar dan tunas bergoyang dengan fase berbeda, mata berkedip dua kali per loop |
 | `BawangPutih` | 8 dtk | ya | umbi bernapas pelan, lapisan depannya bergoyang ringan, mata berkedip dua kali per loop |
+| `LNYAngpao` | 8 dtk | ya | amplop merah miring pelan, rumbai pitanya melambai berlawanan arah |
+| `LNYAwan` | 8 dtk | ya | awan emas melayang naik-turun pelan dan sedikit membesar-mengecil |
+| `LNYBarongsai` | 8 dtk | ya | kepala bergoyang pelan, telinga bergerak berlawanan, mata melirik kiri-kanan, lingkaran dahi berdenyut |
+| `LNYBunga` | 8 dtk | ya | tiga kepala bunga berputar pelan dengan arah dan fase berbeda |
+| `LNYCoin` | 8 dtk | ya | koin berputar seperti dibalik, pita atas dan bawahnya bergoyang pelan |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
 - `background`: nilai CSS (gradasi/warna), atau `transparent` untuk alpha
 - Latar tiap komposisi: `src/backgrounds.ts`, dibuat otomatis dari warna dominan SVG oleh `scripts/make-backgrounds.mjs`. Jalankan ulang script itu setelah menambah objek baru, lalu pasang latarnya di `Root.tsx` (`defaultProps`).
-- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, `Wortel`, `Kol`, `Kentang`, `Timun`, `Ubiungu`, `Brokoli`, `Cabai`, `BawangBombai`, dan `BawangPutih` karena semuanya melayang atau menggantung
+- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, `Wortel`, `Kol`, `Kentang`, `Timun`, `Ubiungu`, `Brokoli`, `Cabai`, `BawangBombai`, `BawangPutih`, `LNYAngpao`, `LNYAwan`, `LNYBarongsai`, `LNYBunga`, dan `LNYCoin` karena semuanya melayang atau menggantung
 
 ## Mulai
 

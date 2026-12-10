@@ -14,6 +14,7 @@ const ids = [
   "Tomat", "Paprika", "Radish", "Terong", "Wortel",
   "Kol", "Kentang", "Timun", "Ubiungu", "Brokoli",
   "Cabai", "BawangBombai", "BawangPutih",
+  "LNYAngpao", "LNYAwan", "LNYBarongsai", "LNYBunga", "LNYCoin",
 ];
 
 mkdirSync("out", { recursive: true });

@@ -70,7 +70,9 @@ const attrOf = (n, k) => n.attrs.find(([a]) => a === k)?.[1];
 
 for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg"))) {
   const name = basename(file, ".svg");
-  const prefix = name.toLowerCase();
+  // Prefix kelas CSS harus diawali huruf (nama seperti "01-LNY-x" akan membuat aturan fill tidak valid).
+  const lower = name.toLowerCase();
+  const prefix = /^[a-z]/.test(lower) ? lower : "s" + lower;
   let src = readFileSync(join(inDir, file), "utf8");
 
   // Awali class dan id supaya tidak bentrok antar-SVG.

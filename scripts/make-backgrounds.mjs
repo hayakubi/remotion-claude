@@ -30,7 +30,7 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) 
   out[id] = `radial-gradient(circle at 50% 46%, ${center} 0%, ${edge} 100%)`;
 }
 
-const lines = Object.entries(out).map(([k, v]) => `  ${k}: "${v}",`).join("\n");
+const lines = Object.entries(out).map(([k, v]) => `  "${k}": "${v}",`).join("\n");
 writeFileSync(
   "src/backgrounds.ts",
   `// File ini dibuat otomatis oleh scripts/make-backgrounds.mjs. Jangan diedit manual.\n` +

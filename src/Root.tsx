@@ -27,6 +27,11 @@ import { Brokoli } from "./animations/Brokoli";
 import { Cabai } from "./animations/Cabai";
 import { BawangBombai } from "./animations/BawangBombai";
 import { BawangPutih } from "./animations/BawangPutih";
+import { LNYAngpao } from "./animations/LNYAngpao";
+import { LNYAwan } from "./animations/LNYAwan";
+import { LNYBarongsai } from "./animations/LNYBarongsai";
+import { LNYBunga } from "./animations/LNYBunga";
+import { LNYCoin } from "./animations/LNYCoin";
 import { Hourglass } from "./animations/Hourglass";
 import { NewYearCap } from "./animations/NewYearCap";
 import { NewYearDrink } from "./animations/NewYearDrink";
@@ -362,6 +367,51 @@ export const RemotionRoot: React.FC = () => {
         width={WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["BawangPutih"] }}
+      />
+      <Composition
+        id="LNYAngpao"
+        component={LNYAngpao}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-angpao"] }}
+      />
+      <Composition
+        id="LNYAwan"
+        component={LNYAwan}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-awan"] }}
+      />
+      <Composition
+        id="LNYBarongsai"
+        component={LNYBarongsai}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-barongsai"] }}
+      />
+      <Composition
+        id="LNYBunga"
+        component={LNYBunga}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-bunga"] }}
+      />
+      <Composition
+        id="LNYCoin"
+        component={LNYCoin}
+        durationInFrames={240} // 8 detik, loop
+        fps={FPS}
+        width={WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-coin"] }}
       />
     </>
   );
