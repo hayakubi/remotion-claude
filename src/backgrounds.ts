@@ -1,11 +1,11 @@
 // File ini dibuat otomatis oleh scripts/make-backgrounds.mjs. Jangan diedit manual.
 /** Latar pastel per objek, diambil dari warna dominan ilustrasinya. */
 export const BACKGROUNDS: Record<string, string> = {
-  "01-LNY-angpao": "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)",
-  "01-LNY-awan": "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)",
-  "01-LNY-barongsai": "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)",
-  "01-LNY-bunga": "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)",
-  "01-LNY-coin": "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)",
+  "01-LNY-angpao": "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)",
+  "01-LNY-awan": "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)",
+  "01-LNY-barongsai": "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)",
+  "01-LNY-bunga": "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)",
+  "01-LNY-coin": "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)",
   "BaloonFace": "radial-gradient(circle at 50% 46%, #fedddb 0%, #fca19b 100%)",
   "BawangBombai": "radial-gradient(circle at 50% 46%, #f8eadd 0%, #edc5a0 100%)",
   "BawangPutih": "radial-gradient(circle at 50% 46%, #fdf8f5 0%, #faede3 100%)",
@@ -41,4 +41,9 @@ export const BACKGROUNDS: Record<string, string> = {
   "TripleBaloon": "radial-gradient(circle at 50% 46%, #fededc 0%, #fda39d 100%)",
   "Ubiungu": "radial-gradient(circle at 50% 46%, #efe0e7 0%, #d4a8bb 100%)",
   "Wortel": "radial-gradient(circle at 50% 46%, #e2eedd 0%, #b0cfa0 100%)",
+  "01-LNY-angpao-krem": "#FBF4E2",
+  "01-LNY-awan-krem": "#FBF4E2",
+  "01-LNY-barongsai-krem": "#FBF4E2",
+  "01-LNY-bunga-krem": "#FBF4E2",
+  "01-LNY-coin-krem": "#FBF4E2",
 };

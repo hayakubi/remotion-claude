@@ -11,7 +11,9 @@ const lum = ([r, g, b]) => (0.299 * r + 0.587 * g + 0.114 * b) / 255;
 const mix = ([r, g, b], t) => [r, g, b].map((c) => Math.round(c + (255 - c) * t));
 const css = (c) => `#${c.map(hex).join("")}`;
 
-const CNY_FLAT = "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)";
+// Set Chinese New Year: latar utama biru tua (kontras dengan merah dan emas), dan varian krem untuk overlay teks.
+const CNY_NAVY = "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)";
+const CNY_IVORY = "#FBF4E2";
 
 const out = {};
 for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) {
@@ -29,9 +31,11 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) 
   const base = ranked[0]?.rgb ?? [200, 200, 200];
   const center = css(mix(base, 0.82));
   const edge = css(mix(base, 0.5));
-  // Set Chinese New Year memakai gradasi merah dengan pusat krem-emas, agar objek utama tetap kontras.
-  out[id] = id.startsWith("01-LNY-") ? CNY_FLAT : `radial-gradient(circle at 50% 46%, ${center} 0%, ${edge} 100%)`;
+  // Set Chinese New Year memakai latar navy (varian krem untuk overlay teks).
+  out[id] = id.startsWith("01-LNY-") ? CNY_NAVY : `radial-gradient(circle at 50% 46%, ${center} 0%, ${edge} 100%)`;
 }
+
+for (const id of Object.keys(out).filter((k) => k.startsWith("01-LNY-"))) out[`${id}-krem`] = CNY_IVORY;
 
 const lines = Object.entries(out).map(([k, v]) => `  "${k}": "${v}",`).join("\n");
 writeFileSync(
