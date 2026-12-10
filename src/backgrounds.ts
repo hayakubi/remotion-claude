@@ -1,11 +1,11 @@
 // File ini dibuat otomatis oleh scripts/make-backgrounds.mjs. Jangan diedit manual.
 /** Latar pastel per objek, diambil dari warna dominan ilustrasinya. */
 export const BACKGROUNDS: Record<string, string> = {
-  "01-LNY-angpao": "#FBE9C6",
-  "01-LNY-awan": "#FBE9C6",
-  "01-LNY-barongsai": "#FBE9C6",
-  "01-LNY-bunga": "#FBE9C6",
-  "01-LNY-coin": "#FBE9C6",
+  "01-LNY-angpao": "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)",
+  "01-LNY-awan": "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)",
+  "01-LNY-barongsai": "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)",
+  "01-LNY-bunga": "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)",
+  "01-LNY-coin": "radial-gradient(circle at 50% 46%, #FBE3A4 0%, #D23A2C 42%, #6B0A12 100%)",
   "BaloonFace": "radial-gradient(circle at 50% 46%, #fedddb 0%, #fca19b 100%)",
   "BawangBombai": "radial-gradient(circle at 50% 46%, #f8eadd 0%, #edc5a0 100%)",
   "BawangPutih": "radial-gradient(circle at 50% 46%, #fdf8f5 0%, #faede3 100%)",
