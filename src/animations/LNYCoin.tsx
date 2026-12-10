@@ -1,11 +1,14 @@
 import React from "react";
-import { useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
+import { Ornaments } from "../components/Ornaments";
+import { LNY_THEMES } from "../backgrounds";
 import { Stage } from "../components/Stage";
 import { defs, parts } from "../svg/01-LNY-coin";
 import { TAU, tf } from "../utils";
 import type { SceneProps } from "./Hourglass";
 
 const S = 0.9;
+const THEME = LNY_THEMES["01-LNY-coin"];
 
 /**
  * Koin (8 detik, loop mulus): koin berputar seperti dibalik (lebar horizontalnya
@@ -21,13 +24,16 @@ export const LNYCoin: React.FC<SceneProps> = ({ background }) => {
   const tail = 4 * Math.sin(TAU * u + 1);
 
   return (
-    <Stage background={background}>
+    <AbsoluteFill style={{ background: background === "transparent" ? "transparent" : background }}>
+      {background !== "transparent" && <Ornaments theme={THEME} />}
+      <Stage background="transparent">
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
         <g transform={tf(540, 200, { rotate: top })}>{parts.pitaPola}</g>
         <g transform={tf(540, 800, { rotate: tail })}>{parts.pita}</g>
         <g transform={tf(540, 560, { sx: flip })}>{parts.coin}</g>
       </g>
-    </Stage>
+      </Stage>
+    </AbsoluteFill>
   );
 };

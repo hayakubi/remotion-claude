@@ -1,11 +1,14 @@
 import React from "react";
-import { useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
+import { Ornaments } from "../components/Ornaments";
+import { LNY_THEMES } from "../backgrounds";
 import { Stage } from "../components/Stage";
 import { defs, parts } from "../svg/01-LNY-bunga";
 import { TAU, tf } from "../utils";
 import type { SceneProps } from "./Hourglass";
 
 const S = 0.9;
+const THEME = LNY_THEMES["01-LNY-bunga"];
 
 /**
  * Bunga (8 detik, loop mulus): tiga kepala bunga berputar pelan di pusatnya
@@ -21,7 +24,9 @@ export const LNYBunga: React.FC<SceneProps> = ({ background }) => {
   const s3 = 3 * Math.sin(TAU * u + 2.2);
 
   return (
-    <Stage background={background}>
+    <AbsoluteFill style={{ background: background === "transparent" ? "transparent" : background }}>
+      {background !== "transparent" && <Ornaments theme={THEME} />}
+      <Stage background="transparent">
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
         {parts.tangkaiBuletan1}
@@ -41,6 +46,7 @@ export const LNYBunga: React.FC<SceneProps> = ({ background }) => {
         {parts.buletan5}
         {parts.batangUtama}
       </g>
-    </Stage>
+      </Stage>
+    </AbsoluteFill>
   );
 };

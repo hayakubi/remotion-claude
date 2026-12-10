@@ -1,11 +1,14 @@
 import React from "react";
-import { useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
+import { Ornaments } from "../components/Ornaments";
+import { LNY_THEMES } from "../backgrounds";
 import { Stage } from "../components/Stage";
 import { defs, parts } from "../svg/01-LNY-barongsai";
 import { TAU, tf } from "../utils";
 import type { SceneProps } from "./Hourglass";
 
 const S = 0.9;
+const THEME = LNY_THEMES["01-LNY-barongsai"];
 
 /**
  * Barongsai (8 detik, loop mulus): kepala bergoyang pelan, telinganya bergerak
@@ -22,7 +25,9 @@ export const LNYBarongsai: React.FC<SceneProps> = ({ background }) => {
   const pulse = 1 + 0.02 * Math.sin(TAU * 2 * u);
 
   return (
-    <Stage background={background}>
+    <AbsoluteFill style={{ background: background === "transparent" ? "transparent" : background }}>
+      {background !== "transparent" && <Ornaments theme={THEME} />}
+      <Stage background="transparent">
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
         <g transform={tf(540, 900, { rotate: sway })}>
@@ -46,6 +51,7 @@ export const LNYBarongsai: React.FC<SceneProps> = ({ background }) => {
           {parts.hidung}
         </g>
       </g>
-    </Stage>
+      </Stage>
+    </AbsoluteFill>
   );
 };

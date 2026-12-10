@@ -1,11 +1,14 @@
 import React from "react";
-import { useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, useCurrentFrame, useVideoConfig } from "remotion";
+import { Ornaments } from "../components/Ornaments";
+import { LNY_THEMES } from "../backgrounds";
 import { Stage } from "../components/Stage";
 import { defs, nested, parts } from "../svg/01-LNY-angpao";
 import { TAU, tf } from "../utils";
 import type { SceneProps } from "./Hourglass";
 
 const S = 0.9;
+const THEME = LNY_THEMES["01-LNY-angpao"];
 
 /**
  * Angpao (8 detik, loop mulus): amplop merah miring pelan seperti diayun tangan,
@@ -20,7 +23,9 @@ export const LNYAngpao: React.FC<SceneProps> = ({ background }) => {
   const tail = 5 * Math.sin(TAU * u + 0.7);
 
   return (
-    <Stage background={background}>
+    <AbsoluteFill style={{ background: background === "transparent" ? "transparent" : background }}>
+      {background !== "transparent" && <Ornaments theme={THEME} />}
+      <Stage background="transparent">
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
         <g transform={tf(540, 600, { rotate: tilt })}>
@@ -32,6 +37,7 @@ export const LNYAngpao: React.FC<SceneProps> = ({ background }) => {
           {nested.buletanAtas}
         </g>
       </g>
-    </Stage>
+      </Stage>
+    </AbsoluteFill>
   );
 };

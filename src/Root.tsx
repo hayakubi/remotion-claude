@@ -413,51 +413,6 @@ export const RemotionRoot: React.FC = () => {
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-coin"] }}
       />
-      <Composition
-        id="LNYAngpaoKrem"
-        component={LNYAngpao}
-        durationInFrames={240} // 8 detik, loop
-        fps={FPS}
-        width={WIDTH}
-        height={HEIGHT}
-        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-angpao-krem"] }}
-      />
-      <Composition
-        id="LNYAwanKrem"
-        component={LNYAwan}
-        durationInFrames={240} // 8 detik, loop
-        fps={FPS}
-        width={WIDTH}
-        height={HEIGHT}
-        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-awan-krem"] }}
-      />
-      <Composition
-        id="LNYBarongsaiKrem"
-        component={LNYBarongsai}
-        durationInFrames={240} // 8 detik, loop
-        fps={FPS}
-        width={WIDTH}
-        height={HEIGHT}
-        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-barongsai-krem"] }}
-      />
-      <Composition
-        id="LNYBungaKrem"
-        component={LNYBunga}
-        durationInFrames={240} // 8 detik, loop
-        fps={FPS}
-        width={WIDTH}
-        height={HEIGHT}
-        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-bunga-krem"] }}
-      />
-      <Composition
-        id="LNYCoinKrem"
-        component={LNYCoin}
-        durationInFrames={240} // 8 detik, loop
-        fps={FPS}
-        width={WIDTH}
-        height={HEIGHT}
-        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-coin-krem"] }}
-      />
     </>
   );
 };

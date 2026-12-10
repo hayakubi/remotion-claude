@@ -88,3 +88,8 @@ Panduan spesifikasi dan strategi microstock ada di [docs/microstock.md](docs/mic
 1. Pindahkan SVG dari `public/svg/pending/` ke `public/svg/animated/` (pastikan tiap bagian punya `id` pada tiap bagian yang mau dianimasikan, mis. `tutup-atas`).
 2. `npm run svg:generate`
 3. Buat komponen animasi di `src/animations/` dan daftarkan di `src/Root.tsx` dan `scripts/render-all.mjs`.
+
+## Latar LNY dan ornamen
+
+- Lima objek Chinese New Year (`01-LNY-*`) memakai palet dari empat referensi: navy (`LNYBarongsai`), krem (`LNYBunga`), hijau giok (`LNYAngpao`, `LNYCoin`), dan marun (`LNYAwan`). Palet tiap objek ada di `LNY_THEMES` pada `src/backgrounds.ts`, dibuat oleh `scripts/make-backgrounds.mjs`.
+- Ornamen (lentera, awan, dan kilau) ada di `src/components/Ornaments.tsx`. Ornamen hanya muncul di render solid. Render alpha tetap transparan tanpa ornamen.

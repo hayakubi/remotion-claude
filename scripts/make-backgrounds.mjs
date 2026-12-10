@@ -1,6 +1,7 @@
-// Membuat latar pastel per objek dari warna dominan ilustrasinya.
+// Membuat latar per objek dan palet ornamen Chinese New Year.
 //   node scripts/make-backgrounds.mjs  ->  src/backgrounds.ts
-// Warna dominan = warna isi paling sering (abaikan putih dan cokelat-gelap garis).
+// Objek buah dan sayur: latar gradasi pastel dari warna dominan SVG.
+// Set LNY (01-LNY-*): palet dari empat referensi (navy, krem, hijau giok, marun).
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { basename, join } from "node:path";
 
@@ -11,13 +12,27 @@ const lum = ([r, g, b]) => (0.299 * r + 0.587 * g + 0.114 * b) / 255;
 const mix = ([r, g, b], t) => [r, g, b].map((c) => Math.round(c + (255 - c) * t));
 const css = (c) => `#${c.map(hex).join("")}`;
 
-// Set Chinese New Year: latar utama biru tua (kontras dengan merah dan emas), dan varian krem untuk overlay teks.
-const CNY_NAVY = "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)";
-const CNY_IVORY = "#FBF4E2";
+const LNY_PALETTES = {
+  navy: { background: "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)", accent: "#E7B95A", soft: "#8FA0C9" },
+  krem: { background: "#FBF4E2", accent: "#B98322", soft: "#E9D3A0" },
+  hijau: { background: "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)", accent: "#E8C46A", soft: "#7FB08F" },
+  marun: { background: "radial-gradient(circle at 50% 46%, #93202F 0%, #4A0A14 100%)", accent: "#E9BE62", soft: "#C0606A" },
+};
+const LNY_MAP = {
+  "01-LNY-angpao": "hijau",
+  "01-LNY-awan": "marun",
+  "01-LNY-barongsai": "navy",
+  "01-LNY-bunga": "krem",
+  "01-LNY-coin": "hijau",
+};
 
 const out = {};
 for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) {
   const id = basename(file, ".svg");
+  if (id.startsWith("01-LNY-")) {
+    out[id] = LNY_PALETTES[LNY_MAP[id] ?? "navy"].background;
+    continue;
+  }
   const src = readFileSync(join(inDir, file), "utf8");
   const counts = new Map();
   for (const m of src.matchAll(/(?:fill:|fill="|stop-color[:=]"?)\s*#([0-9a-fA-F]{6})/g)) {
@@ -29,19 +44,19 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) 
     .filter(({ rgb }) => lum(rgb) > 0.2 && lum(rgb) < 0.9)
     .sort((a, b) => b.n - a.n);
   const base = ranked[0]?.rgb ?? [200, 200, 200];
-  const center = css(mix(base, 0.82));
-  const edge = css(mix(base, 0.5));
-  // Set Chinese New Year memakai latar navy (varian krem untuk overlay teks).
-  out[id] = id.startsWith("01-LNY-") ? CNY_NAVY : `radial-gradient(circle at 50% 46%, ${center} 0%, ${edge} 100%)`;
+  out[id] = `radial-gradient(circle at 50% 46%, ${css(mix(base, 0.82))} 0%, ${css(mix(base, 0.5))} 100%)`;
 }
 
-for (const id of Object.keys(out).filter((k) => k.startsWith("01-LNY-"))) out[`${id}-krem`] = CNY_IVORY;
-
+const themeLines = Object.entries(LNY_MAP)
+  .map(([id, p]) => `  "${id}": { background: "${LNY_PALETTES[p].background}", accent: "${LNY_PALETTES[p].accent}", soft: "${LNY_PALETTES[p].soft}" },`)
+  .join("\n");
 const lines = Object.entries(out).map(([k, v]) => `  "${k}": "${v}",`).join("\n");
 writeFileSync(
   "src/backgrounds.ts",
   `// File ini dibuat otomatis oleh scripts/make-backgrounds.mjs. Jangan diedit manual.\n` +
-    `/** Latar pastel per objek, diambil dari warna dominan ilustrasinya. */\n` +
-    `export const BACKGROUNDS: Record<string, string> = {\n${lines}\n};\n`,
+    `export type LnyTheme = { background: string; accent: string; soft: string };\n\n` +
+    `/** Palet tiap objek LNY: latar, warna aksen ornamen, dan warna lembut. */\n` +
+    `export const LNY_THEMES: Record<string, LnyTheme> = {\n${themeLines}\n};\n\n` +
+    `/** Latar per objek. */\nexport const BACKGROUNDS: Record<string, string> = {\n${lines}\n};\n`,
 );
 console.log(`✓ src/backgrounds.ts (${Object.keys(out).length} latar)`);
