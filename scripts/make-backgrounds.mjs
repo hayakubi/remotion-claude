@@ -11,6 +11,8 @@ const lum = ([r, g, b]) => (0.299 * r + 0.587 * g + 0.114 * b) / 255;
 const mix = ([r, g, b], t) => [r, g, b].map((c) => Math.round(c + (255 - c) * t));
 const css = (c) => `#${c.map(hex).join("")}`;
 
+const CNY_FLAT = "#FBE9C6";
+
 const out = {};
 for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) {
   const id = basename(file, ".svg");
@@ -27,7 +29,8 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) 
   const base = ranked[0]?.rgb ?? [200, 200, 200];
   const center = css(mix(base, 0.82));
   const edge = css(mix(base, 0.5));
-  out[id] = `radial-gradient(circle at 50% 46%, ${center} 0%, ${edge} 100%)`;
+  // Set Chinese New Year memakai latar flat krem-emas (kertas festival), agar merah dan emas ilustrasi tetap kontras.
+  out[id] = id.startsWith("01-LNY-") ? CNY_FLAT : `radial-gradient(circle at 50% 46%, ${center} 0%, ${edge} 100%)`;
 }
 
 const lines = Object.entries(out).map(([k, v]) => `  "${k}": "${v}",`).join("\n");
