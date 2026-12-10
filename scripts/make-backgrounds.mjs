@@ -13,10 +13,10 @@ const mix = ([r, g, b], t) => [r, g, b].map((c) => Math.round(c + (255 - c) * t)
 const css = (c) => `#${c.map(hex).join("")}`;
 
 const LNY_PALETTES = {
-  navy: { background: "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)", accent: "#E7B95A", soft: "#8FA0C9" },
-  krem: { background: "#FBF4E2", accent: "#B98322", soft: "#E9D3A0" },
-  hijau: { background: "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)", accent: "#E8C46A", soft: "#7FB08F" },
-  marun: { background: "radial-gradient(circle at 50% 46%, #93202F 0%, #4A0A14 100%)", accent: "#E9BE62", soft: "#C0606A" },
+  navy: { kind: "navy", background: "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)", accent: "#E7B95A", soft: "#8FA0C9" },
+  krem: { kind: "krem", background: "#FBF4E2", accent: "#B98322", soft: "#E9D3A0" },
+  hijau: { kind: "hijau", background: "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)", accent: "#E8C46A", soft: "#7FB08F" },
+  marun: { kind: "marun", background: "radial-gradient(circle at 50% 46%, #93202F 0%, #4A0A14 100%)", accent: "#E9BE62", soft: "#C0606A" },
 };
 const LNY_MAP = {
   "01-LNY-angpao": "hijau",
@@ -48,13 +48,13 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) 
 }
 
 const themeLines = Object.entries(LNY_MAP)
-  .map(([id, p]) => `  "${id}": { background: "${LNY_PALETTES[p].background}", accent: "${LNY_PALETTES[p].accent}", soft: "${LNY_PALETTES[p].soft}" },`)
+  .map(([id, p]) => `  "${id}": { kind: "${LNY_PALETTES[p].kind}", background: "${LNY_PALETTES[p].background}", accent: "${LNY_PALETTES[p].accent}", soft: "${LNY_PALETTES[p].soft}" },`)
   .join("\n");
 const lines = Object.entries(out).map(([k, v]) => `  "${k}": "${v}",`).join("\n");
 writeFileSync(
   "src/backgrounds.ts",
   `// File ini dibuat otomatis oleh scripts/make-backgrounds.mjs. Jangan diedit manual.\n` +
-    `export type LnyTheme = { background: string; accent: string; soft: string };\n\n` +
+    `export type LnyTheme = { kind: \"navy\" | \"krem\" | \"hijau\" | \"marun\"; background: string; accent: string; soft: string };\n\n` +
     `/** Palet tiap objek LNY: latar, warna aksen ornamen, dan warna lembut. */\n` +
     `export const LNY_THEMES: Record<string, LnyTheme> = {\n${themeLines}\n};\n\n` +
     `/** Latar per objek. */\nexport const BACKGROUNDS: Record<string, string> = {\n${lines}\n};\n`,

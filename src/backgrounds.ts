@@ -1,13 +1,13 @@
 // File ini dibuat otomatis oleh scripts/make-backgrounds.mjs. Jangan diedit manual.
-export type LnyTheme = { background: string; accent: string; soft: string };
+export type LnyTheme = { kind: "navy" | "krem" | "hijau" | "marun"; background: string; accent: string; soft: string };
 
 /** Palet tiap objek LNY: latar, warna aksen ornamen, dan warna lembut. */
 export const LNY_THEMES: Record<string, LnyTheme> = {
-  "01-LNY-angpao": { background: "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)", accent: "#E8C46A", soft: "#7FB08F" },
-  "01-LNY-awan": { background: "radial-gradient(circle at 50% 46%, #93202F 0%, #4A0A14 100%)", accent: "#E9BE62", soft: "#C0606A" },
-  "01-LNY-barongsai": { background: "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)", accent: "#E7B95A", soft: "#8FA0C9" },
-  "01-LNY-bunga": { background: "#FBF4E2", accent: "#B98322", soft: "#E9D3A0" },
-  "01-LNY-coin": { background: "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)", accent: "#E8C46A", soft: "#7FB08F" },
+  "01-LNY-angpao": { kind: "hijau", background: "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)", accent: "#E8C46A", soft: "#7FB08F" },
+  "01-LNY-awan": { kind: "marun", background: "radial-gradient(circle at 50% 46%, #93202F 0%, #4A0A14 100%)", accent: "#E9BE62", soft: "#C0606A" },
+  "01-LNY-barongsai": { kind: "navy", background: "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)", accent: "#E7B95A", soft: "#8FA0C9" },
+  "01-LNY-bunga": { kind: "krem", background: "#FBF4E2", accent: "#B98322", soft: "#E9D3A0" },
+  "01-LNY-coin": { kind: "hijau", background: "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)", accent: "#E8C46A", soft: "#7FB08F" },
 };
 
 /** Latar per objek. */
