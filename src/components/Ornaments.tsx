@@ -5,7 +5,7 @@ import type { LnyTheme } from "../backgrounds";
 
 // Ornamen latar full-frame (koordinat 4K), satu set per palet. Semua gerakan periodik agar loop mulus.
 const W = 3840;
-const H = 3840; // kanvas persegi; tata letak asli dirancang untuk 3840x2160
+const H = 3840; // ruang tata letak ornamen (viewBox); otomatis diskalakan ke ukuran kanvas
 const DY = H - 2160;
 // Posisi y: bagian atas tetap, bagian bawah ikut turun, bagian tengah bergeser proporsional.
 const Y = (y: number) => Math.round(y + DY * Math.min(1, Math.max(0, (y - 600) / 1100)));

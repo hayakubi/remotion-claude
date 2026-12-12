@@ -44,8 +44,8 @@ import { DEFAULT_BACKGROUND } from "./utils";
 import { BACKGROUNDS } from "./backgrounds";
 
 // 4K UHD landscape, 30 fps (diterima Shutterstock, Adobe Stock, Envato, Storyblocks).
-const WIDTH = 3840;
-const HEIGHT = 3840;
+const WIDTH = 2160;
+const HEIGHT = 2160;
 const FPS = 30;
 
 const defaultProps = { background: DEFAULT_BACKGROUND, shadow: true };

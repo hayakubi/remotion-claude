@@ -1,6 +1,6 @@
 # remotion-claude
 
-Animasi 4K persegi (3840x3840, 30 fps) berbasis [Remotion](https://www.remotion.dev), dibuat dari ilustrasi SVG untuk dijual di situs microstock.
+Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), dibuat dari ilustrasi SVG untuk dijual di situs microstock.
 
 ## Komposisi
 
