@@ -16,7 +16,7 @@ type StageProps = {
   /** Nilai CSS background, atau "transparent" untuk render dengan alpha. */
   background: string;
   ground?: Ground;
-  /** Ukuran sisi objek dalam piksel (kanvas 3840x2160). */
+  /** Ukuran sisi objek dalam piksel (kanvas persegi 3840x3840). */
   size?: number;
   children: React.ReactNode;
 };
@@ -24,7 +24,7 @@ type StageProps = {
 export const Stage: React.FC<StageProps> = ({
   background,
   ground,
-  size = 1900,
+  size = 3380,
   children,
 }) => {
   const scale = ground?.scale ?? 1;

@@ -5,7 +5,10 @@ import type { LnyTheme } from "../backgrounds";
 
 // Ornamen latar full-frame (koordinat 4K), satu set per palet. Semua gerakan periodik agar loop mulus.
 const W = 3840;
-const H = 2160;
+const H = 3840; // kanvas persegi; tata letak asli dirancang untuk 3840x2160
+const DY = H - 2160;
+// Posisi y: bagian atas tetap, bagian bawah ikut turun, bagian tengah bergeser proporsional.
+const Y = (y: number) => Math.round(y + DY * Math.min(1, Math.max(0, (y - 600) / 1100)));
 const CX = W / 2;
 const CY = H / 2;
 
@@ -89,30 +92,30 @@ const Burst: React.FC<{ x: number; y: number; r: number; n: number; c: string; u
 const Navy: React.FC<P> = ({ u, c, soft }) => {
   const sway = (ph: number, amp: number) => amp * Math.sin(TAU * u + ph);
   const bars = [
-    { x: 40, y: 1120, w: 520, ph: 0 },
-    { x: 130, y: 1190, w: 380, ph: 1.5 },
-    { x: W - 580, y: 1090, w: 560, ph: 3 },
-    { x: W - 520, y: 1160, w: 400, ph: 4.4 },
+    { x: 40, y: Y(1120), w: 520, ph: 0 },
+    { x: 130, y: Y(1190), w: 380, ph: 1.5 },
+    { x: W - 580, y: Y(1090), w: 560, ph: 3 },
+    { x: W - 520, y: Y(1160), w: 400, ph: 4.4 },
   ];
   return (
     <>
       {bars.map((b, i) => (
         <rect key={i} x={b.x + 40 * Math.sin(TAU * u + b.ph)} y={b.y} width={b.w} height={34} rx={17} fill="#1A2748" />
       ))}
-      <Lantern x={400} y={620} s={2.1} a={sway(0, 3)} c={c} />
-      <Lantern x={760} y={420} s={1.4} a={sway(1.2, 4)} c={c} />
-      <Lantern x={W - 760} y={440} s={1.4} a={sway(2.4, 4)} c={c} />
-      <Lantern x={W - 400} y={620} s={2.1} a={sway(3.6, 3)} c={c} />
-      <Cloud x={470} y={1730} s={1.5} u={u} phase={0.4} stroke={c} sw={7} />
-      <Cloud x={W - 460} y={1730} s={1.5} flip u={u} phase={2.2} stroke={c} sw={7} tail />
-      <Sparkle x={1000} y={240} r={30} fill={c} u={u} i={0} />
-      <Sparkle x={3200} y={240} r={26} fill={c} u={u} i={1} />
-      <Sparkle x={620} y={880} r={40} fill={c} u={u} i={2} />
-      <Sparkle x={3460} y={1520} r={44} fill={c} u={u} i={3} />
-      <Sparkle x={3640} y={1080} r={22} fill={soft} u={u} i={4} />
-      <Sparkle x={240} y={1480} r={20} fill={soft} u={u} i={5} />
-      <Dot x={3260} y={880} r={7} fill={c} u={u} i={0} />
-      <Dot x={1500} y={1900} r={6} fill={soft} u={u} i={1} />
+      <Lantern x={400} y={Y(620)} s={2.1} a={sway(0, 3)} c={c} />
+      <Lantern x={760} y={Y(420)} s={1.4} a={sway(1.2, 4)} c={c} />
+      <Lantern x={W - 760} y={Y(440)} s={1.4} a={sway(2.4, 4)} c={c} />
+      <Lantern x={W - 400} y={Y(620)} s={2.1} a={sway(3.6, 3)} c={c} />
+      <Cloud x={470} y={Y(1730)} s={1.5} u={u} phase={0.4} stroke={c} sw={7} />
+      <Cloud x={W - 460} y={Y(1730)} s={1.5} flip u={u} phase={2.2} stroke={c} sw={7} tail />
+      <Sparkle x={1000} y={Y(240)} r={30} fill={c} u={u} i={0} />
+      <Sparkle x={3200} y={Y(240)} r={26} fill={c} u={u} i={1} />
+      <Sparkle x={620} y={Y(880)} r={40} fill={c} u={u} i={2} />
+      <Sparkle x={3460} y={Y(1520)} r={44} fill={c} u={u} i={3} />
+      <Sparkle x={3640} y={Y(1080)} r={22} fill={soft} u={u} i={4} />
+      <Sparkle x={240} y={Y(1480)} r={20} fill={soft} u={u} i={5} />
+      <Dot x={3260} y={Y(880)} r={7} fill={c} u={u} i={0} />
+      <Dot x={1500} y={Y(1900)} r={6} fill={soft} u={u} i={1} />
     </>
   );
 };
@@ -135,14 +138,14 @@ const Krem: React.FC<P> = ({ u, c, soft }) => (
       </mask>
     </defs>
     <rect width={W} height={H} fill="url(#lat)" mask="url(#latMask)" opacity={0.55} />
-    <Cloud x={580} y={520} s={1.7} u={u} phase={0} fill={soft} swirl="#F3E4BD" sw={6} tail />
-    <Cloud x={W - 600} y={520} s={1.7} flip u={u} phase={1.7} fill={soft} swirl="#F3E4BD" sw={6} tail />
-    <Cloud x={620} y={1740} s={1.5} u={u} phase={3.2} fill={soft} swirl="#F3E4BD" sw={6} tail />
-    <Cloud x={W - 520} y={1700} s={1.8} flip u={u} phase={4.6} fill={soft} swirl="#F3E4BD" sw={6} tail />
-    <Sparkle x={520} y={1140} r={26} fill={soft} u={u} i={0} />
-    <Sparkle x={3300} y={1220} r={30} fill={c} u={u} i={1} />
-    <Sparkle x={2900} y={300} r={20} fill={soft} u={u} i={2} />
-    <Sparkle x={1300} y={1880} r={20} fill={c} u={u} i={3} />
+    <Cloud x={580} y={Y(520)} s={1.7} u={u} phase={0} fill={soft} swirl="#F3E4BD" sw={6} tail />
+    <Cloud x={W - 600} y={Y(520)} s={1.7} flip u={u} phase={1.7} fill={soft} swirl="#F3E4BD" sw={6} tail />
+    <Cloud x={620} y={Y(1740)} s={1.5} u={u} phase={3.2} fill={soft} swirl="#F3E4BD" sw={6} tail />
+    <Cloud x={W - 520} y={Y(1700)} s={1.8} flip u={u} phase={4.6} fill={soft} swirl="#F3E4BD" sw={6} tail />
+    <Sparkle x={520} y={Y(1140)} r={26} fill={soft} u={u} i={0} />
+    <Sparkle x={3300} y={Y(1220)} r={30} fill={c} u={u} i={1} />
+    <Sparkle x={2900} y={Y(300)} r={20} fill={soft} u={u} i={2} />
+    <Sparkle x={1300} y={Y(1880)} r={20} fill={c} u={u} i={3} />
   </>
 );
 
@@ -176,16 +179,16 @@ const Hijau: React.FC<P> = ({ u, c, soft }) => {
       <g opacity={0.7}>
         <Seigaiha x={480} y={300 + bob(0)} r={115} c={c} fill={fill} />
         <Seigaiha x={W - 480} y={300 + bob(1.5)} r={115} c={c} fill={fill} flip />
-        <Seigaiha x={420} y={1700 + bob(3)} r={125} c={c} fill={fill} />
-        <Seigaiha x={W - 420} y={1700 + bob(4.5)} r={125} c={c} fill={fill} flip />
+        <Seigaiha x={420} y={Y(1700) + bob(3)} r={125} c={c} fill={fill} />
+        <Seigaiha x={W - 420} y={Y(1700) + bob(4.5)} r={125} c={c} fill={fill} flip />
       </g>
-      <Burst x={400} y={1040} r={80} n={12} c={c} u={u} phase={0} />
-      <Burst x={3430} y={820} r={70} n={12} c={c} u={u} phase={2} />
-      <Sparkle x={3380} y={1100} r={26} fill={c} u={u} i={0} />
-      <Sparkle x={560} y={1640 - 340} r={22} fill={soft} u={u} i={1} />
-      <Dot x={1010} y={380} r={8} fill={c} u={u} i={0} />
-      <Dot x={2900} y={1700} r={7} fill={soft} u={u} i={1} />
-      <Dot x={2300} y={250} r={6} fill={c} u={u} i={2} />
+      <Burst x={400} y={Y(1040)} r={80} n={12} c={c} u={u} phase={0} />
+      <Burst x={3430} y={Y(820)} r={70} n={12} c={c} u={u} phase={2} />
+      <Sparkle x={3380} y={Y(1100)} r={26} fill={c} u={u} i={0} />
+      <Sparkle x={560} y={Y(1300)} r={22} fill={soft} u={u} i={1} />
+      <Dot x={1010} y={Y(380)} r={8} fill={c} u={u} i={0} />
+      <Dot x={2900} y={Y(1700)} r={7} fill={soft} u={u} i={1} />
+      <Dot x={2300} y={Y(250)} r={6} fill={c} u={u} i={2} />
     </>
   );
 };
@@ -208,9 +211,9 @@ const Marun: React.FC<P> = ({ u, c, soft }) => {
         {Array.from({ length: N }, (_, i) => {
           const a = (i / N) * TAU;
           const k = 0.8 + 0.2 * Math.sin(TAU * 2 * u + i * 0.8);
-          const r1 = 640;
+          const r1 = 900;
           const r2 = r1 + (i % 3 === 0 ? 330 : i % 3 === 1 ? 190 : 120) * k;
-          return <line key={i} x1={CX + Math.cos(a) * r1} y1={CY + Math.sin(a) * r1 * 0.78} x2={CX + Math.cos(a) * r2} y2={CY + Math.sin(a) * r2 * 0.78} />;
+          return <line key={i} x1={CX + Math.cos(a) * r1} y1={CY + Math.sin(a) * r1 } x2={CX + Math.cos(a) * r2} y2={CY + Math.sin(a) * r2 } />;
         })}
       </g>
       <g opacity={0.9}>
@@ -219,18 +222,18 @@ const Marun: React.FC<P> = ({ u, c, soft }) => {
         <Frame c={c} t={`translate(0 ${H}) scale(1 -1)`} />
         <Frame c={c} t={`translate(${W} ${H}) scale(-1 -1)`} />
       </g>
-      <Cloud x={620} y={800} s={1.6} u={u} phase={0.3} fill={c} swirl="#7E1F2B" sw={6} tail />
-      <Cloud x={W - 560} y={680} s={1.8} flip u={u} phase={2.1} fill={c} swirl="#7E1F2B" sw={6} tail />
-      <Cloud x={640} y={1720} s={1.1} u={u} phase={4} fill={c} swirl="#7E1F2B" sw={6} tail />
-      <Burst x={2840} y={400} r={120} n={20} c={c} u={u} phase={0} />
-      <Burst x={940} y={470} r={80} n={16} c={c} u={u} phase={2.2} />
-      <Sparkle x={520} y={380} r={26} fill={c} u={u} i={0} />
-      <Sparkle x={3340} y={1480} r={32} fill={c} u={u} i={1} />
-      <Sparkle x={1200} y={1800} r={24} fill={soft} u={u} i={2} />
-      <Sparkle x={3260} y={1000} r={22} fill={soft} u={u} i={3} />
-      <Dot x={400} y={1220} r={9} fill={soft} u={u} i={0} />
-      <Dot x={3560} y={1300} r={9} fill={soft} u={u} i={1} />
-      <Dot x={2200} y={300} r={7} fill={soft} u={u} i={2} />
+      <Cloud x={620} y={Y(800)} s={1.6} u={u} phase={0.3} fill={c} swirl="#7E1F2B" sw={6} tail />
+      <Cloud x={W - 560} y={Y(680)} s={1.8} flip u={u} phase={2.1} fill={c} swirl="#7E1F2B" sw={6} tail />
+      <Cloud x={640} y={Y(1720)} s={1.1} u={u} phase={4} fill={c} swirl="#7E1F2B" sw={6} tail />
+      <Burst x={2840} y={Y(400)} r={120} n={20} c={c} u={u} phase={0} />
+      <Burst x={940} y={Y(470)} r={80} n={16} c={c} u={u} phase={2.2} />
+      <Sparkle x={520} y={Y(380)} r={26} fill={c} u={u} i={0} />
+      <Sparkle x={3340} y={Y(1480)} r={32} fill={c} u={u} i={1} />
+      <Sparkle x={1200} y={Y(1800)} r={24} fill={soft} u={u} i={2} />
+      <Sparkle x={3260} y={Y(1000)} r={22} fill={soft} u={u} i={3} />
+      <Dot x={400} y={Y(1220)} r={9} fill={soft} u={u} i={0} />
+      <Dot x={3560} y={Y(1300)} r={9} fill={soft} u={u} i={1} />
+      <Dot x={2200} y={Y(300)} r={7} fill={soft} u={u} i={2} />
     </>
   );
 };
