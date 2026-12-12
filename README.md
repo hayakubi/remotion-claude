@@ -65,6 +65,8 @@ npm run dev            # Remotion Studio untuk preview
 ```bash
 npm run render:solid   # out/<Id>.mp4        H.264, latar gradasi
 npm run render:alpha   # out/<Id>_alpha.mov  ProRes 4444, latar transparan
+npm run render:alpha4k24  # out/<Id>_alpha_4k24.mov  alpha, 2160x2160, 24 fps
+npm run render:alpha1080  # out/<Id>_alpha_1080.mov  alpha, 1080x1080, 30 fps
 ```
 
 Render 4K cukup berat; render satu komposisi saja dengan

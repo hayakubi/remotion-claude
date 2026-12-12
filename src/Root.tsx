@@ -48,6 +48,12 @@ const WIDTH = 2160;
 const HEIGHT = 2160;
 const FPS = 30;
 
+// Frame rate bisa diganti lewat props (--props='{"fps":24}'); durasi detik tetap, loop tetap mulus.
+const meta = (frames30: number) => ({ props }: { props: Record<string, unknown> }) => {
+  const fps = typeof props.fps === "number" ? props.fps : FPS;
+  return { fps, durationInFrames: Math.round((frames30 / FPS) * fps) };
+};
+
 const defaultProps = { background: DEFAULT_BACKGROUND, shadow: true };
 
 export const RemotionRoot: React.FC = () => {
@@ -57,6 +63,7 @@ export const RemotionRoot: React.FC = () => {
         id="Hourglass"
         component={Hourglass}
         durationInFrames={300} // 10 detik
+        calculateMetadata={meta(300)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -66,6 +73,7 @@ export const RemotionRoot: React.FC = () => {
         id="NewYearCap"
         component={NewYearCap}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -75,6 +83,7 @@ export const RemotionRoot: React.FC = () => {
         id="NewYearDrink"
         component={NewYearDrink}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -84,6 +93,7 @@ export const RemotionRoot: React.FC = () => {
         id="NewYearGift"
         component={NewYearGift}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -93,6 +103,7 @@ export const RemotionRoot: React.FC = () => {
         id="NewYearHat"
         component={NewYearHat}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -102,6 +113,7 @@ export const RemotionRoot: React.FC = () => {
         id="NewYearMask"
         component={NewYearMask}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -111,6 +123,7 @@ export const RemotionRoot: React.FC = () => {
         id="NewYearStar"
         component={NewYearStar}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -120,6 +133,7 @@ export const RemotionRoot: React.FC = () => {
         id="StarGlasses"
         component={StarGlasses}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -129,6 +143,7 @@ export const RemotionRoot: React.FC = () => {
         id="BaloonFace"
         component={BaloonFace}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -138,6 +153,7 @@ export const RemotionRoot: React.FC = () => {
         id="FirecrackerCalendar"
         component={FirecrackerCalendar}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -147,6 +163,7 @@ export const RemotionRoot: React.FC = () => {
         id="Petasan"
         component={Petasan}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -156,6 +173,7 @@ export const RemotionRoot: React.FC = () => {
         id="TripleBaloon"
         component={TripleBaloon}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -165,6 +183,7 @@ export const RemotionRoot: React.FC = () => {
         id="Botol"
         component={Botol}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -174,6 +193,7 @@ export const RemotionRoot: React.FC = () => {
         id="GelasCheers"
         component={GelasCheers}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -183,6 +203,7 @@ export const RemotionRoot: React.FC = () => {
         id="LampuDisko"
         component={LampuDisko}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -192,6 +213,7 @@ export const RemotionRoot: React.FC = () => {
         id="PetasanGantung"
         component={PetasanGantung}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -201,6 +223,7 @@ export const RemotionRoot: React.FC = () => {
         id="Terompet"
         component={Terompet}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -210,6 +233,7 @@ export const RemotionRoot: React.FC = () => {
         id="Jam"
         component={Jam}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -219,6 +243,7 @@ export const RemotionRoot: React.FC = () => {
         id="PartyBlow"
         component={PartyBlow}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -228,6 +253,7 @@ export const RemotionRoot: React.FC = () => {
         id="Permen"
         component={Permen}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -237,6 +263,7 @@ export const RemotionRoot: React.FC = () => {
         id="PetasanLuncur"
         component={PetasanLuncur}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -246,6 +273,7 @@ export const RemotionRoot: React.FC = () => {
         id="Pita"
         component={Pita}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -255,6 +283,7 @@ export const RemotionRoot: React.FC = () => {
         id="Tomat"
         component={Tomat}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -264,6 +293,7 @@ export const RemotionRoot: React.FC = () => {
         id="Paprika"
         component={Paprika}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -273,6 +303,7 @@ export const RemotionRoot: React.FC = () => {
         id="Radish"
         component={Radish}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -282,6 +313,7 @@ export const RemotionRoot: React.FC = () => {
         id="Terong"
         component={Terong}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -291,6 +323,7 @@ export const RemotionRoot: React.FC = () => {
         id="Wortel"
         component={Wortel}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -300,6 +333,7 @@ export const RemotionRoot: React.FC = () => {
         id="Kol"
         component={Kol}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -309,6 +343,7 @@ export const RemotionRoot: React.FC = () => {
         id="Kentang"
         component={Kentang}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -318,6 +353,7 @@ export const RemotionRoot: React.FC = () => {
         id="Timun"
         component={Timun}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -327,6 +363,7 @@ export const RemotionRoot: React.FC = () => {
         id="Ubiungu"
         component={Ubiungu}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -336,6 +373,7 @@ export const RemotionRoot: React.FC = () => {
         id="Brokoli"
         component={Brokoli}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -345,6 +383,7 @@ export const RemotionRoot: React.FC = () => {
         id="Cabai"
         component={Cabai}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -354,6 +393,7 @@ export const RemotionRoot: React.FC = () => {
         id="BawangBombai"
         component={BawangBombai}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -363,6 +403,7 @@ export const RemotionRoot: React.FC = () => {
         id="BawangPutih"
         component={BawangPutih}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -372,6 +413,7 @@ export const RemotionRoot: React.FC = () => {
         id="LNYAngpao"
         component={LNYAngpao}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -381,6 +423,7 @@ export const RemotionRoot: React.FC = () => {
         id="LNYAwan"
         component={LNYAwan}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -390,6 +433,7 @@ export const RemotionRoot: React.FC = () => {
         id="LNYBarongsai"
         component={LNYBarongsai}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -399,6 +443,7 @@ export const RemotionRoot: React.FC = () => {
         id="LNYBunga"
         component={LNYBunga}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
@@ -408,6 +453,7 @@ export const RemotionRoot: React.FC = () => {
         id="LNYCoin"
         component={LNYCoin}
         durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
         fps={FPS}
         width={WIDTH}
         height={HEIGHT}
