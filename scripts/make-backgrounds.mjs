@@ -24,6 +24,11 @@ const LNY_MAP = {
   "01-LNY-barongsai": "navy",
   "01-LNY-bunga": "krem",
   "01-LNY-coin": "hijau",
+  "01-LNY-gapura": "navy",
+  "01-LNY-ikan": "hijau",
+  "01-LNY-jeruk": "marun",
+  "01-LNY-kambing1": "navy",
+  "01-LNY-kambing2": "hijau",
 };
 
 const out = {};

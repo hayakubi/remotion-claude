@@ -4,7 +4,7 @@ import { Stage } from "../components/Stage";
 import { defs, parts } from "../svg/01-LNY-awan";
 import { tf } from "../utils";
 import { wave } from "./lnyMotion";
-import type { SceneProps } from "./Hourglass";
+import type { SceneProps } from "../types";
 
 const S = 0.9;
 

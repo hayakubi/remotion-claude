@@ -8,16 +8,12 @@ import { mkdirSync, writeFileSync } from "node:fs";
 
 const mode = process.argv[2] ?? "solid";
 const ids = [
-  "Hourglass", "NewYearCap", "NewYearDrink", "NewYearGift",
-  "NewYearHat", "NewYearMask", "NewYearStar", "StarGlasses",
-  "FirecrackerCalendar", "Petasan", "TripleBaloon", "BaloonFace",
-  "Botol", "GelasCheers", "LampuDisko", "PetasanGantung",
-  "Terompet", "Jam", "PartyBlow", "Permen", "PetasanLuncur", "Pita",
-  "Tomat", "Paprika", "Radish", "Terong", "Wortel",
-  "Kol", "Kentang", "Timun", "Ubiungu", "Brokoli",
-  "Cabai", "BawangBombai", "BawangPutih",
   "LNYAngpao", "LNYAwan", "LNYBarongsai", "LNYBunga", "LNYCoin",
+  "LNYGapura", "LNYIkan", "LNYJeruk", "LNYKambing1", "LNYKambing2",
 ];
+
+// Diarsipkan (tidak dirender lagi, lihat src/archive/ArchiveRoot.tsx):
+// Hourglass, NewYearCap, NewYearDrink, NewYearGift, NewYearHat, NewYearMask, NewYearStar, StarGlasses, FirecrackerCalendar, Petasan, TripleBaloon, BaloonFace, Botol, GelasCheers, LampuDisko, PetasanGantung, Terompet, Jam, PartyBlow, Permen, PetasanLuncur, Pita, Tomat, Paprika, Radish, Terong, Wortel, Kol, Kentang, Timun, Ubiungu, Brokoli, Cabai, BawangBombai, BawangPutih.
 
 mkdirSync("out", { recursive: true });
 // Alpha: latar transparan dan tanpa bayangan lantai.

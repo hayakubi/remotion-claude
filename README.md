@@ -46,12 +46,17 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `LNYBarongsai` | 8 dtk | ya | menari 4 hentakan per loop: lompat dengan squash & stretch, telinga mengepak, rahang mengunyah, mata melirik dan berkedip, alis, topi, dan hidung bergoyang |
 | `LNYBunga` | 8 dtk | ya | ranting meliuk tertiup angin, tangkai dan kuncup berayun berlapis, tiap bunga mekar-mengatup dengan kelopak, benang sari, dan putik bergerak sendiri |
 | `LNYCoin` | 8 dtk | ya | koin menggantung berputar penuh 2 kali per loop dengan jeda di tiap sisi, kilau menyapu, bayangan saat miring, pita dan rumbai berayun |
+| `LNYGapura` | 8 dtk | ya | gerbang melayang pelan, dua lampion berayun seperti pendulum dengan rumbai tertinggal, cahaya lampion berdenyut bergantian |
+| `LNYIkan` | 8 dtk | ya | ikan koi berenang: ekor mengibas dengan sirip tertinggal, badan meliuk, sirip, insang, dan mulut bergerak, sisik berkilau, mata berkedip |
+| `LNYJeruk` | 8 dtk | ya | dua jeruk memantul seperti jeli bergantian, daun bergetar berlainan fase, bunga mekar-mengatup, dahan melayang |
+| `LNYKambing1` | 8 dtk | ya | kepala kambing melompat riang 4 kali per loop, telinga, tanduk, topi, dan lonceng mengayun, pipi berdenyut, hidung dan mulut bergerak |
+| `LNYKambing2` | 8 dtk | ya | kambing melompat dengan kaki terjulur dan menekuk, ekor mengibas, kepala mengangguk, lonceng, rumbai, dan pelana bergoyang |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
 - `background`: nilai CSS (gradasi/warna), atau `transparent` untuk alpha
 - Latar tiap komposisi: `src/backgrounds.ts`, dibuat otomatis dari warna dominan SVG oleh `scripts/make-backgrounds.mjs`. Jalankan ulang script itu setelah menambah objek baru, lalu pasang latarnya di `Root.tsx` (`defaultProps`).
-- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, `Wortel`, `Kol`, `Kentang`, `Timun`, `Ubiungu`, `Brokoli`, `Cabai`, `BawangBombai`, `BawangPutih`, `LNYAngpao`, `LNYAwan`, `LNYBarongsai`, `LNYBunga`, dan `LNYCoin` karena semuanya melayang atau menggantung
+- `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `LNYGapura`, `LNYIkan`, `LNYJeruk`, `LNYKambing1`, `LNYKambing2`, `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, `Wortel`, `Kol`, `Kentang`, `Timun`, `Ubiungu`, `Brokoli`, `Cabai`, `BawangBombai`, `BawangPutih`, `LNYAngpao`, `LNYAwan`, `LNYBarongsai`, `LNYBunga`, dan `LNYCoin` karena semuanya melayang atau menggantung
 
 ## Mulai
 
@@ -94,4 +99,8 @@ Panduan spesifikasi dan strategi microstock ada di [docs/microstock.md](docs/mic
 ## Latar LNY dan ornamen
 
 - Lima objek Chinese New Year (`01-LNY-*`) memakai palet dari empat referensi: navy (`LNYBarongsai`), krem (`LNYBunga`), hijau giok (`LNYAngpao`, `LNYCoin`), dan marun (`LNYAwan`). Palet tiap objek ada di `LNY_THEMES` pada `src/backgrounds.ts`, dibuat oleh `scripts/make-backgrounds.mjs`.
-- Komposisi LNY (`LNYAngpao`, `LNYAwan`, `LNYBarongsai`, `LNYBunga`, `LNYCoin`) berukuran 4K landscape 3840x2160 dengan latar gradasi tanpa ornamen. Komponen `src/components/Ornaments.tsx` masih ada tetapi tidak dipakai.
+- Komposisi LNY (`LNYAngpao`, `LNYAwan`, `LNYBarongsai`, `LNYBunga`, `LNYCoin`, `LNYGapura`, `LNYIkan`, `LNYJeruk`, `LNYKambing1`, `LNYKambing2`) berukuran 4K landscape 3840x2160 dengan latar gradasi tanpa ornamen. Komponen `src/components/Ornaments.tsx` masih ada tetapi tidak dipakai.
+
+## Arsip
+
+Komposisi non-LNY (Hourglass, NewYear*, buah dan sayur, dan lainnya) diarsipkan di `src/archive/`. Kodenya utuh tetapi tidak terdaftar di `src/Root.tsx` dan tidak ikut `npm run render:*`. Untuk mengaktifkannya kembali, impor `ArchiveCompositions` dari `src/archive/ArchiveRoot.tsx` lalu render `<ArchiveCompositions />` di dalam `RemotionRoot`, dan tambahkan id-nya ke `ids` pada `scripts/render-all.mjs`.

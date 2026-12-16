@@ -8,6 +8,11 @@ export const LNY_THEMES: Record<string, LnyTheme> = {
   "01-LNY-barongsai": { kind: "navy", background: "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)", accent: "#E7B95A", soft: "#8FA0C9" },
   "01-LNY-bunga": { kind: "krem", background: "radial-gradient(circle at 50% 46%, #FFF9EA 0%, #F1DFB4 100%)", accent: "#B98322", soft: "#E9D3A0" },
   "01-LNY-coin": { kind: "hijau", background: "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)", accent: "#E8C46A", soft: "#7FB08F" },
+  "01-LNY-gapura": { kind: "navy", background: "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)", accent: "#E7B95A", soft: "#8FA0C9" },
+  "01-LNY-ikan": { kind: "hijau", background: "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)", accent: "#E8C46A", soft: "#7FB08F" },
+  "01-LNY-jeruk": { kind: "marun", background: "radial-gradient(circle at 50% 46%, #93202F 0%, #4A0A14 100%)", accent: "#E9BE62", soft: "#C0606A" },
+  "01-LNY-kambing1": { kind: "navy", background: "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)", accent: "#E7B95A", soft: "#8FA0C9" },
+  "01-LNY-kambing2": { kind: "hijau", background: "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)", accent: "#E8C46A", soft: "#7FB08F" },
 };
 
 /** Latar per objek. */
@@ -17,6 +22,11 @@ export const BACKGROUNDS: Record<string, string> = {
   "01-LNY-barongsai": "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)",
   "01-LNY-bunga": "radial-gradient(circle at 50% 46%, #FFF9EA 0%, #F1DFB4 100%)",
   "01-LNY-coin": "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)",
+  "01-LNY-gapura": "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)",
+  "01-LNY-ikan": "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)",
+  "01-LNY-jeruk": "radial-gradient(circle at 50% 46%, #93202F 0%, #4A0A14 100%)",
+  "01-LNY-kambing1": "radial-gradient(circle at 50% 46%, #22305C 0%, #0E1530 100%)",
+  "01-LNY-kambing2": "radial-gradient(circle at 50% 46%, #2B6B50 0%, #0F2B20 100%)",
   "BaloonFace": "radial-gradient(circle at 50% 46%, #fedddb 0%, #fca19b 100%)",
   "BawangBombai": "radial-gradient(circle at 50% 46%, #f8eadd 0%, #edc5a0 100%)",
   "BawangPutih": "radial-gradient(circle at 50% 46%, #fdf8f5 0%, #faede3 100%)",
