@@ -41,11 +41,11 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `Cabai` | 8 dtk | ya | cabai bergoyang pelan, tangkainya melambai berlawanan arah, kilau berdenyut, mata berkedip dua kali per loop |
 | `BawangBombai` | 8 dtk | ya | umbi bernapas pelan, akar dan tunas bergoyang dengan fase berbeda, mata berkedip dua kali per loop |
 | `BawangPutih` | 8 dtk | ya | umbi bernapas pelan, lapisan depannya bergoyang ringan, mata berkedip dua kali per loop |
-| `LNYAngpao` | 8 dtk | ya | amplop merah miring pelan, rumbai pitanya melambai berlawanan arah |
-| `LNYAwan` | 8 dtk | ya | awan emas melayang naik-turun pelan dan sedikit membesar-mengecil |
-| `LNYBarongsai` | 8 dtk | ya | kepala bergoyang pelan, telinga bergerak berlawanan, mata melirik kiri-kanan, lingkaran dahi berdenyut |
-| `LNYBunga` | 8 dtk | ya | tiga kepala bunga berputar pelan dengan arah dan fase berbeda |
-| `LNYCoin` | 8 dtk | ya | koin berputar seperti dibalik, pita atas dan bawahnya bergoyang pelan |
+| `LNYAngpao` | 8 dtk | ya | amplop melayang dan berayun, badan bernapas, simpul emas berputar, tali dan rumbai berayun berlapis |
+| `LNYAwan` | 8 dtk | ya | awan melayang di lintasan lonjong sambil condong dan berputar, badan mengembang-mengempis bergantian seperti uap |
+| `LNYBarongsai` | 8 dtk | ya | menari 4 hentakan per loop: lompat dengan squash & stretch, telinga mengepak, rahang mengunyah, mata melirik dan berkedip, alis, topi, dan hidung bergoyang |
+| `LNYBunga` | 8 dtk | ya | ranting meliuk tertiup angin, tangkai dan kuncup berayun berlapis, tiap bunga mekar-mengatup dengan kelopak, benang sari, dan putik bergerak sendiri |
+| `LNYCoin` | 8 dtk | ya | koin menggantung berputar penuh 2 kali per loop dengan jeda di tiap sisi, kilau menyapu, bayangan saat miring, pita dan rumbai berayun |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
@@ -94,4 +94,4 @@ Panduan spesifikasi dan strategi microstock ada di [docs/microstock.md](docs/mic
 ## Latar LNY dan ornamen
 
 - Lima objek Chinese New Year (`01-LNY-*`) memakai palet dari empat referensi: navy (`LNYBarongsai`), krem (`LNYBunga`), hijau giok (`LNYAngpao`, `LNYCoin`), dan marun (`LNYAwan`). Palet tiap objek ada di `LNY_THEMES` pada `src/backgrounds.ts`, dibuat oleh `scripts/make-backgrounds.mjs`.
-- Ornamen ada di `src/components/Ornaments.tsx`, satu set per palet: navy (lentera gantung, awan garis, bar awan), krem (awan emas, pola kisi di sudut), hijau giok (pola gelombang seigaiha, ledakan kecil), marun (bingkai kisi, awan emas, sinar matahari, kembang api). Ornamen hanya muncul di render solid. Render alpha tetap transparan tanpa ornamen.
+- Komposisi LNY (`LNYAngpao`, `LNYAwan`, `LNYBarongsai`, `LNYBunga`, `LNYCoin`) berukuran 4K landscape 3840x2160 dengan latar gradasi tanpa ornamen. Komponen `src/components/Ornaments.tsx` masih ada tetapi tidak dipakai.

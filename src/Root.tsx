@@ -47,6 +47,8 @@ import { BACKGROUNDS } from "./backgrounds";
 const WIDTH = 2160;
 const HEIGHT = 2160;
 const FPS = 30;
+// Set LNY memakai 4K landscape (UHD), set lainnya persegi.
+const LNY_WIDTH = 3840;
 
 // Frame rate bisa diganti lewat props (--props='{"fps":24}'); durasi detik tetap, loop tetap mulus.
 const meta = (frames30: number) => ({ props }: { props: Record<string, unknown> }) => {
@@ -415,7 +417,7 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={240} // 8 detik, loop
         calculateMetadata={meta(240)}
         fps={FPS}
-        width={WIDTH}
+        width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-angpao"] }}
       />
@@ -425,7 +427,7 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={240} // 8 detik, loop
         calculateMetadata={meta(240)}
         fps={FPS}
-        width={WIDTH}
+        width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-awan"] }}
       />
@@ -435,7 +437,7 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={240} // 8 detik, loop
         calculateMetadata={meta(240)}
         fps={FPS}
-        width={WIDTH}
+        width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-barongsai"] }}
       />
@@ -445,7 +447,7 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={240} // 8 detik, loop
         calculateMetadata={meta(240)}
         fps={FPS}
-        width={WIDTH}
+        width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-bunga"] }}
       />
@@ -455,7 +457,7 @@ export const RemotionRoot: React.FC = () => {
         durationInFrames={240} // 8 detik, loop
         calculateMetadata={meta(240)}
         fps={FPS}
-        width={WIDTH}
+        width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-coin"] }}
       />
