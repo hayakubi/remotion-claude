@@ -15,6 +15,11 @@ import { LNYKambing4 } from "./animations/LNYKambing4";
 import { LNYKantong } from "./animations/LNYKantong";
 import { LNYKembangapi } from "./animations/LNYKembangapi";
 import { LNYKendang } from "./animations/LNYKendang";
+import { LNYKipas } from "./animations/LNYKipas";
+import { LNYLampion } from "./animations/LNYLampion";
+import { LNYPerahuemas } from "./animations/LNYPerahuemas";
+import { LNYPetasan } from "./animations/LNYPetasan";
+import { LNYVasbunga } from "./animations/LNYVasbunga";
 import { BACKGROUNDS } from "./backgrounds";
 import { FPS, HEIGHT, LNY_WIDTH, defaultProps, meta } from "./config";
 
@@ -171,6 +176,56 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-kendang"] }}
+      />
+      <Composition
+        id="LNYKipas"
+        component={LNYKipas}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-kipas"] }}
+      />
+      <Composition
+        id="LNYLampion"
+        component={LNYLampion}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-lampion"] }}
+      />
+      <Composition
+        id="LNYPerahuemas"
+        component={LNYPerahuemas}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-perahuemas"] }}
+      />
+      <Composition
+        id="LNYPetasan"
+        component={LNYPetasan}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-petasan"] }}
+      />
+      <Composition
+        id="LNYVasbunga"
+        component={LNYVasbunga}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-vasbunga"] }}
       />
     </>
   );

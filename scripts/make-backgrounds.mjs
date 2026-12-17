@@ -34,6 +34,11 @@ const LNY_MAP = {
   "01-LNY-kantong": "hijau",
   "01-LNY-kembangapi": "navy",
   "01-LNY-kendang": "hijau",
+  "01-LNY-kipas": "navy",
+  "01-LNY-lampion": "navy",
+  "01-LNY-perahuemas": "marun",
+  "01-LNY-petasan": "hijau",
+  "01-LNY-vasbunga": "krem",
 };
 
 const out = {};

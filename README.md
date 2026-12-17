@@ -56,6 +56,11 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `LNYKantong` | 8 dtk | ya | Kantong keberuntungan memantul seperti karung penuh, bibir kantong bergoyang, tali berayun berlapis, motif emas berdenyut dan bunga berputar pelan |
 | `LNYKembangapi` | 8 dtk | ya | Kembang api tangan: tangkai bergoyang, sumbu berkedip, 15 percikan memancar keluar-masuk bergantian (bintang berputar, bunga berdenyut, tetes merah memudar) |
 | `LNYKendang` | 8 dtk | ya | Kendang dipukul dua tongkat bergantian 4x per loop, badan menekan dan kulit bergetar, pita dan rumbai berayun |
+| `LNYKipas` | 8 dtk | ya | Kipas dikibas kiri-kanan dari pegangan, helai melebar-menyempit, rusuk mengikuti dengan jeda, bunga berdenyut bergantian, pita dan rumbai berayun |
+| `LNYLampion` | 8 dtk | ya | Lampion berayun seperti pendulum, badan menggembung, cahaya dalam berdenyut seperti lilin, simpul pita dan rumbai berayun tertinggal |
+| `LNYPerahuemas` | 8 dtk | ya | Perahu emas melompat 2x dengan squash & stretch, gumpalan emas berdenyut, kilau berkedip, tiga percikan memancar bergantian |
+| `LNYPetasan` | 8 dtk | ya | Petasan gantung berayun pendulum, tiap selongsong bergoyang beda fase, tali dan manik tertinggal, rumbai mengibas |
+| `LNYVasbunga` | 8 dtk | ya | Pot bunga plum memantul pelan, pohon mengayun dari pangkal, tiap bunga berputar dan berdenyut berbeda fase, kuncup membesar-mengecil |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
