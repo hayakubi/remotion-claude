@@ -29,6 +29,11 @@ const LNY_MAP = {
   "01-LNY-jeruk": "marun",
   "01-LNY-kambing1": "navy",
   "01-LNY-kambing2": "hijau",
+  "01-LNY-kambing3": "navy",
+  "01-LNY-kambing4": "marun",
+  "01-LNY-kantong": "hijau",
+  "01-LNY-kembangapi": "navy",
+  "01-LNY-kendang": "hijau",
 };
 
 const out = {};

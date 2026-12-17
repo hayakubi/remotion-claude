@@ -51,6 +51,11 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `LNYJeruk` | 8 dtk | ya | dua jeruk memantul seperti jeli bergantian, daun bergetar berlainan fase, bunga mekar-mengatup, dahan melayang |
 | `LNYKambing1` | 8 dtk | ya | kepala kambing melompat riang 4 kali per loop, telinga, tanduk, topi, dan lonceng mengayun, pipi berdenyut, hidung dan mulut bergerak |
 | `LNYKambing2` | 8 dtk | ya | kambing melompat dengan kaki terjulur dan menekuk, ekor mengibas, kepala mengangguk, lonceng, rumbai, dan pelana bergoyang |
+| `LNYKambing3` | 8 dtk | ya | Kepala kambing menggeleng riang sambil memantul (squash & stretch), telinga mengepak bergantian, tanduk dan jambul tertinggal, pipi berdenyut, hidung mengendus, mulut mengunyah |
+| `LNYKambing4` | 8 dtk | ya | Kambing berselendang melonjak 2x, kepala menoleh, ujung selendang berkibar berlapis, telinga/tanduk mengayun, pipi berdenyut |
+| `LNYKantong` | 8 dtk | ya | Kantong keberuntungan memantul seperti karung penuh, bibir kantong bergoyang, tali berayun berlapis, motif emas berdenyut dan bunga berputar pelan |
+| `LNYKembangapi` | 8 dtk | ya | Kembang api tangan: tangkai bergoyang, sumbu berkedip, 15 percikan memancar keluar-masuk bergantian (bintang berputar, bunga berdenyut, tetes merah memudar) |
+| `LNYKendang` | 8 dtk | ya | Kendang dipukul dua tongkat bergantian 4x per loop, badan menekan dan kulit bergetar, pita dan rumbai berayun |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 

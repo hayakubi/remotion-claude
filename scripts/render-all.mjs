@@ -10,6 +10,7 @@ const mode = process.argv[2] ?? "solid";
 const ids = [
   "LNYAngpao", "LNYAwan", "LNYBarongsai", "LNYBunga", "LNYCoin",
   "LNYGapura", "LNYIkan", "LNYJeruk", "LNYKambing1", "LNYKambing2",
+  "LNYKambing3", "LNYKambing4", "LNYKantong", "LNYKembangapi", "LNYKendang",
 ];
 
 // Diarsipkan (tidak dirender lagi, lihat src/archive/ArchiveRoot.tsx):
