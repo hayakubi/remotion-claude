@@ -20,7 +20,9 @@ const parseAttrs = (s) => {
   return attrs;
 };
 
-const parse = (src) => {
+const parse = (raw) => {
+  // Buang deklarasi XML dan komentar (mis. keluaran Adobe Illustrator).
+  const src = raw.replace(/<\?[\s\S]*?\?>/g, "").replace(/<!--[\s\S]*?-->/g, "");
   const rootNode = { tag: "root", attrs: [], children: [] };
   const stack = [rootNode];
   const re = /<(\/?)([a-zA-Z][\w:-]*)((?:[^>"']|"[^"]*"|'[^']*')*?)(\/?)>|([^<]+)/g;
@@ -53,7 +55,22 @@ const ser = (node, pad) => {
   if (node.tag === "title") return "";
   const attrs = node.attrs
     .filter(([k]) => !k.startsWith("xmlns"))
-    .map(([k, v]) => `${reactAttr(k)}="${v}"`)
+    .map(([k, v]) => {
+      if (k === "xlink:href") return `xlinkHref="${v}"`;
+      if (k === "style" && node.tag !== "style") {
+        const o = v
+          .split(";")
+          .map((d) => d.trim())
+          .filter(Boolean)
+          .map((d) => {
+            const [prop, ...rest] = d.split(":");
+            return `${JSON.stringify(prop.trim().replace(/-([a-z])/g, (_, c) => c.toUpperCase()))}: ${JSON.stringify(rest.join(":").trim())}`;
+          })
+          .join(", ");
+        return `style={{ ${o} }}`;
+      }
+      return `${reactAttr(k)}="${v}"`;
+    })
     .join(" ");
   const open = `<${node.tag}${attrs ? " " + attrs : ""}`;
   if (node.tag === "style") {
@@ -82,11 +99,14 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg"))) {
     .replace(/url\(#clip-path/g, `url(#${prefix}-clip-path`);
 
   const svg = parse(src).children.find((c) => c.tag === "svg");
-  const defs = svg.children.find((c) => c.tag === "defs");
+  let defs = svg.children.find((c) => c.tag === "defs") ?? { tag: "defs", attrs: [], children: [] };
+  // Keluaran Illustrator menaruh <style> langsung di bawah <svg>; masukkan ke defs.
+  const topStyles = svg.children.filter((c) => c.tag === "style");
+  if (topStyles.length) defs = { ...defs, children: [...topStyles, ...defs.children] };
   // Jika root hanya berisi satu <g> tanpa id (grup pembungkus ber-clip), anak-anaknya dianggap tingkat-atas.
-  const topEls = svg.children.filter((c) => c.tag && c.tag !== "defs" && c.tag !== "title");
+  const topEls = svg.children.filter((c) => c.tag && c.tag !== "defs" && c.tag !== "title" && c.tag !== "style");
   const scope = topEls.length === 1 && topEls[0].tag === "g" && !attrOf(topEls[0], "id") ? topEls[0] : svg;
-  const parts = scope.children.filter((c) => c.tag && c.tag !== "defs" && c.tag !== "title" && attrOf(c, "id"));
+  const parts = scope.children.filter((c) => c.tag && c.tag !== "defs" && c.tag !== "title" && c.tag !== "style" && attrOf(c, "id"));
 
   const partLines = [];
   const innerLines = [];

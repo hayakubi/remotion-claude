@@ -1,7 +1,7 @@
 import React from "react";
 import { useCurrentFrame, useVideoConfig } from "remotion";
 import { Stage } from "../components/Stage";
-import { defs, kids, nested, parts } from "../svg/01-LNY-ikan";
+import { clipClass, defs, kids, nested, parts } from "../svg/01-LNY-ikan";
 import { blink, tf } from "../utils";
 import { wave } from "./lnyMotion";
 import type { SceneProps } from "../types";
@@ -47,7 +47,8 @@ export const LNYIkan: React.FC<SceneProps> = ({ background }) => {
             <g transform={tf(520, 390, { rotate: dorsal })}>{parts.siripKepala}</g>
             <g transform={tf(385, 665, { rotate: finFront })}>{parts.siripBawahDepan}</g>
             <g transform={tf(580, 740, { rotate: finBack })}>{parts.siripBawahBelakang}</g>
-            <g>
+            {/* Pembungkus ber-clip dipertahankan: mulut dan insang tetap terpotong mengikuti bentuk badan. */}
+            <g className={clipClass.body}>
               {nested.baseBody}
               <g transform={tf(130, 335, { rotate: mouth })}>{nested.mulut}</g>
               <g transform={`translate(${gill} 0)`}>{nested.insang}</g>
@@ -56,7 +57,7 @@ export const LNYIkan: React.FC<SceneProps> = ({ background }) => {
               {nested.bolaMata}
               <g transform={`translate(${lookX} ${lookY})`}>{nested.pupil}</g>
             </g>
-            <g>
+            <g className={clipClass.body}>
               {kids.sisik.map((e, i) => (
                 <g key={i} transform={tf(500, 580, { tx: 3 * wave(u, 2, i * 1.3), sx: 1 + 0.015 * wave(u, 2, i * 1.3 + 1), sy: 1 + 0.015 * wave(u, 2, i * 1.3 + 1) })}>
                   {e}

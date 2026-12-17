@@ -40,14 +40,14 @@ export const LNYJeruk: React.FC<SceneProps> = ({ background }) => {
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
         <g transform={tf(540, 960, { ty: bob, rotate: sway })}>
-          <g transform={tf(410, 950, { sx: leftSx, sy: leftSy })}>{parts.jerukKiri}</g>
-          <g transform={tf(726, 930, { sx: rightSx, sy: rightSy })}>{parts.jerukKanan}</g>
           <g transform={tf(500, 500, { rotate: leaf4 })}>{parts.daun4}</g>
           <g transform={tf(413, 395, { rotate: leaf3 })}>{parts.daun3}</g>
           <g transform={tf(400, 410, { rotate: leaf2 })}>{parts.daun2}</g>
           <g transform={tf(410, 480, { rotate: leaf1 })}>{parts.daun1}</g>
           {parts.tangkaiUtama}
           {parts.tangkaiKecil}
+          <g transform={tf(410, 950, { sx: leftSx, sy: leftSy })}>{parts.jerukKiri}</g>
+          <g transform={tf(726, 930, { sx: rightSx, sy: rightSy })}>{parts.jerukKanan}</g>
           <g transform={tf(459, 491, { rotate: bloomRot, sx: bloom, sy: bloom })}>{parts.bunga}</g>
         </g>
       </g>
