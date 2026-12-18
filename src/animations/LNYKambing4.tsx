@@ -10,9 +10,9 @@ const S = 0.9;
 
 /**
  * Kambing berselendang (8 detik, loop mulus): melonjak 2 kali per loop dengan kepala
- * menoleh. Ujung selendang berkibar dengan jeda berlapis (bagian belakang dan depan
- * berlawanan fase), telinga dan tanduk mengayun, mata tersenyum terangkat, pipi berdenyut,
- * hidung mengendus, mulut mengunyah.
+ * menoleh. Selendang ikut berputar bersama kepala (tanpa patah di leher) dan ujungnya
+ * berkibar tipis dengan jeda berlapis, telinga dan tanduk mengayun, mata tersenyum terangkat, pipi berdenyut,
+ * hidung mengendus.
  */
 export const LNYKambing4: React.FC<SceneProps> = ({ background }) => {
   const frame = useCurrentFrame();
@@ -34,11 +34,10 @@ export const LNYKambing4: React.FC<SceneProps> = ({ background }) => {
   const eyes = -5 * b;
   const blush = 1 + 0.1 * (0.5 + 0.5 * wave(u, 2, 0.8));
   const nose = 1 + 0.07 * (0.5 + 0.5 * wave(u, 8, 0.3));
-  const chew = 1 + 0.8 * (0.5 + 0.5 * wave(u, 4, -0.5));
 
-  const scarfBack = 7 * wave(u, 2, -1.6) + 3 * wave(u, 4, 0.2);
-  const scarfFront = -8 * wave(u, 2, -2.3) + 3 * wave(u, 4, 1.4);
-  const scarfMain = 1.8 * wave(u, 2, -1.2);
+  const scarfBack = 4 * wave(u, 2, -1.6) + 2 * wave(u, 4, 0.2);
+  const scarfFront = -5 * wave(u, 2, -2.3) + 2 * wave(u, 4, 1.4);
+  const scarfMain = 0;
 
   return (
     <Stage background={background}>
@@ -57,18 +56,18 @@ export const LNYKambing4: React.FC<SceneProps> = ({ background }) => {
             </g>
             <g transform={tf(400, 528, { sx: blush, sy: blush })}>{nested.blush}</g>
             <g transform={tf(703, 519, { sx: blush, sy: blush })}>{nested.blush2}</g>
-            <g transform={tf(552, 563, { sy: chew })}>{nested.mulut}</g>
+            {nested.mulut}
             <g transform={tf(555, 535, { sx: nose, sy: nose })}>
               {nested.pinkHidung}
               {nested.hidung}
             </g>
             <g transform={`translate(0 ${fluff})`}>{nested.buluJidat}</g>
-          </g>
-          <g transform={tf(700, 650, { rotate: scarfBack })}>{nested.backScarf}</g>
-          <g transform={tf(640, 700, { rotate: scarfFront })}>{nested.frontScarf}</g>
-          <g transform={tf(560, 600, { rotate: scarfMain })}>
-            {nested.mainScarf}
-            {nested.topLayerScarf}
+            <g transform={tf(700, 650, { rotate: scarfBack })}>{nested.backScarf}</g>
+              <g transform={tf(640, 700, { rotate: scarfFront })}>{nested.frontScarf}</g>
+              <g transform={tf(560, 600, { rotate: scarfMain })}>
+              {nested.mainScarf}
+              {nested.topLayerScarf}
+            </g>
           </g>
         </g>
       </g>

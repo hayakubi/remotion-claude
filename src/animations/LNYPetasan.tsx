@@ -10,38 +10,37 @@ const S = 0.9;
 
 /**
  * Petasan gantung (8 detik, loop mulus): digantung dari simpul merah dan berayun seperti
- * pendulum. Tiap selongsong bergoyang sendiri dengan fase berbeda (efek rantai), tali dan
- * manik merah di bawah tertinggal, rumbai mengibas, simpul atas berdenyut.
+ * pendulum. Urutan layer mengikuti SVG asli (tali, rumbai, manik, simpul, lalu empat
+ * selongsong). Tali, selongsong, manik, dan rumbai satu rantai: semuanya ikut berayun dari
+ * titik gantung dengan satu sudut jeda yang sama, rumbai hanya menambah kibasan kecil dari
+ * manik, sehingga gerakannya sinkron.
  */
 export const LNYPetasan: React.FC<SceneProps> = ({ background }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const u = frame / durationInFrames;
 
-  const swing = 6 * wave(u, 1, 0.4) + 1.6 * wave(u, 3, 1.1);
-  const stringSway = 2.5 * wave(u, 1, 0.4 - 0.5);
-  const rollA = 3.2 * wave(u, 2, -0.6);
-  const rollB = 3.2 * wave(u, 2, -0.6 + 1.6);
-  const rollC = 3.2 * wave(u, 2, -0.6 + 3.2);
-  const rollD = 3.2 * wave(u, 2, -0.6 + 4.8);
-  const tail = 8 * wave(u, 2, -1.8);
-  const tassel = 11 * wave(u, 4, -1.0) + 3 * wave(u, 2, 0.3);
-  const knot = 1 + 0.035 * wave(u, 4, 0.2);
+  const swing = 6 * wave(u, 1, 0.4) + 1.2 * wave(u, 3, 1.1);
+  // Rantai di bawah simpul tertinggal sedikit di belakang ayunan utama.
+  const chain = 2.2 * wave(u, 1, 0.4 - 0.7) + 0.6 * wave(u, 3, 1.1 - 0.9);
+  const tassel = 5 * wave(u, 1, 0.4 - 1.5) + 2 * wave(u, 3, 1.1 - 1.8);
+  const knot = 1 + 0.03 * wave(u, 3, 0.2);
+  const roll = (i: number) => 1.1 * wave(u, 3, 1.1 - 0.9 + i * 1.7);
 
   return (
     <Stage background={background}>
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
         <g transform={tf(540, 40, { rotate: swing })}>
-          <g transform={tf(540, 270, { sx: knot, sy: knot })}>{nested.pitaPola}</g>
-          <g transform={tf(540, 270, { rotate: stringSway })}>{nested.taliPita}</g>
-          <g transform={tf(547, 560, { rotate: rollA })}>{nested.kiriAtas}</g>
-          <g transform={tf(547, 560, { rotate: rollB })}>{nested.kananAtas}</g>
-          <g transform={tf(547, 700, { rotate: rollC })}>{nested.kiriBawah}</g>
-          <g transform={tf(547, 700, { rotate: rollD })}>{nested.kananBawah}</g>
-          <g transform={tf(547, 860, { rotate: tail })}>
-            <g transform={tf(565, 878, { rotate: tassel })}>{nested.rumbai}</g>
+          <g transform={tf(540, 230, { rotate: chain })}>
+            {nested.taliPita}
+            <g transform={tf(563, 877, { rotate: tassel })}>{nested.rumbai}</g>
             {nested.buletanMerah}
+            <g transform={tf(540, 270, { sx: knot, sy: knot })}>{nested.pitaPola}</g>
+            <g transform={tf(750, 800, { rotate: roll(3) })}>{nested.kananBawah}</g>
+            <g transform={tf(500, 700, { rotate: roll(2) })}>{nested.kiriBawah}</g>
+            <g transform={tf(730, 450, { rotate: roll(1) })}>{nested.kananAtas}</g>
+            <g transform={tf(480, 440, { rotate: roll(0) })}>{nested.kiriAtas}</g>
           </g>
         </g>
       </g>

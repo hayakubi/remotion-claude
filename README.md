@@ -46,21 +46,21 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `LNYBarongsai` | 8 dtk | ya | menari 4 hentakan per loop: lompat dengan squash & stretch, telinga mengepak, rahang mengunyah, mata melirik dan berkedip, alis, topi, dan hidung bergoyang |
 | `LNYBunga` | 8 dtk | ya | ranting meliuk tertiup angin, tangkai dan kuncup berayun berlapis, tiap bunga mekar-mengatup dengan kelopak, benang sari, dan putik bergerak sendiri |
 | `LNYCoin` | 8 dtk | ya | koin menggantung berputar penuh 2 kali per loop dengan jeda di tiap sisi, kilau menyapu, bayangan saat miring, pita dan rumbai berayun |
-| `LNYGapura` | 8 dtk | ya | gerbang melayang pelan, dua lampion berayun seperti pendulum dengan rumbai tertinggal, cahaya lampion berdenyut bergantian |
+| `LNYGapura` | 8 dtk | ya | Gerbang diam; hanya dua lampion yang berayun seperti pendulum dengan rumbai tertinggal (tanpa efek cahaya) |
 | `LNYIkan` | 8 dtk | ya | ikan koi berenang: ekor mengibas dengan sirip tertinggal, badan meliuk, sirip, insang, dan mulut bergerak, sisik berkilau, mata berkedip |
 | `LNYJeruk` | 8 dtk | ya | dua jeruk memantul seperti jeli bergantian, daun bergetar berlainan fase, bunga mekar-mengatup, dahan melayang |
-| `LNYKambing1` | 8 dtk | ya | kepala kambing melompat riang 4 kali per loop, telinga, tanduk, topi, dan lonceng mengayun, pipi berdenyut, hidung dan mulut bergerak |
+| `LNYKambing1` | 8 dtk | ya | Kepala kambing melompat riang 4 kali per loop, telinga, tanduk, topi, dan lonceng mengayun, pipi berdenyut, hidung bergerak |
 | `LNYKambing2` | 8 dtk | ya | kambing melompat dengan kaki terjulur dan menekuk, ekor mengibas, kepala mengangguk, lonceng, rumbai, dan pelana bergoyang |
-| `LNYKambing3` | 8 dtk | ya | Kepala kambing menggeleng riang sambil memantul (squash & stretch), telinga mengepak bergantian, tanduk dan jambul tertinggal, pipi berdenyut, hidung mengendus, mulut mengunyah |
-| `LNYKambing4` | 8 dtk | ya | Kambing berselendang melonjak 2x, kepala menoleh, ujung selendang berkibar berlapis, telinga/tanduk mengayun, pipi berdenyut |
+| `LNYKambing3` | 8 dtk | ya | Kepala kambing menggeleng riang sambil memantul (squash & stretch), telinga mengepak bergantian, tanduk dan jambul tertinggal, pipi berdenyut, hidung mengendus |
+| `LNYKambing4` | 8 dtk | ya | Kambing berselendang melonjak 2x, kepala menoleh dan selendang ikut berputar bersama kepala, ujung selendang berkibar tipis, telinga/tanduk mengayun, pipi berdenyut |
 | `LNYKantong` | 8 dtk | ya | Kantong keberuntungan memantul seperti karung penuh, bibir kantong bergoyang, tali berayun berlapis, motif emas berdenyut dan bunga berputar pelan |
 | `LNYKembangapi` | 8 dtk | ya | Kembang api tangan: tangkai bergoyang, sumbu berkedip, 15 percikan memancar keluar-masuk bergantian (bintang berputar, bunga berdenyut, tetes merah memudar) |
 | `LNYKendang` | 8 dtk | ya | Kendang dipukul dua tongkat bergantian 4x per loop, badan menekan dan kulit bergetar, pita dan rumbai berayun |
 | `LNYKipas` | 8 dtk | ya | Kipas dikibas kiri-kanan dari pegangan, helai melebar-menyempit, rusuk mengikuti dengan jeda, bunga berdenyut bergantian, pita dan rumbai berayun |
 | `LNYLampion` | 8 dtk | ya | Lampion berayun seperti pendulum, badan menggembung, cahaya dalam berdenyut seperti lilin, simpul pita dan rumbai berayun tertinggal |
 | `LNYPerahuemas` | 8 dtk | ya | Perahu emas melompat 2x dengan squash & stretch, gumpalan emas berdenyut, kilau berkedip, tiga percikan memancar bergantian |
-| `LNYPetasan` | 8 dtk | ya | Petasan gantung berayun pendulum, tiap selongsong bergoyang beda fase, tali dan manik tertinggal, rumbai mengibas |
-| `LNYVasbunga` | 8 dtk | ya | Pot bunga plum memantul pelan, pohon mengayun dari pangkal, tiap bunga berputar dan berdenyut berbeda fase, kuncup membesar-mengecil |
+| `LNYPetasan` | 8 dtk | ya | Petasan gantung berayun pendulum; tali, selongsong, manik, dan rumbai satu rantai sinkron, selongsong bergoyang tipis (urutan layer sesuai SVG asli) |
+| `LNYVasbunga` | 8 dtk | ya | Pot diam; pohon mengayun dari pangkal, tiap bunga berputar dan berdenyut berbeda fase, kuncup membesar-mengecil |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
@@ -79,6 +79,7 @@ npm run dev            # Remotion Studio untuk preview
 
 ```bash
 npm run render:solid   # out/<Id>.mp4        H.264, latar gradasi
+npm run render:white   # out/<Id>_white.mp4  H.264, latar putih polos tanpa bayangan (Pinterest)
 npm run render:alpha   # out/<Id>_alpha.mov  ProRes 4444, latar transparan
 npm run render:alpha4k24  # out/<Id>_alpha_4k24.mov  alpha, 2160x2160, 24 fps
 npm run render:alpha1080  # out/<Id>_alpha_1080.mov  alpha, 1080x1080, 30 fps

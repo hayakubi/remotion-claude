@@ -3,7 +3,7 @@ import { useCurrentFrame, useVideoConfig } from "remotion";
 import { Stage } from "../components/Stage";
 import { defs, nested, parts } from "../svg/01-LNY-vasbunga";
 import { tf } from "../utils";
-import { bounce, wave } from "./lnyMotion";
+import { wave } from "./lnyMotion";
 import type { SceneProps } from "../types";
 
 const S = 0.9;
@@ -25,7 +25,7 @@ const BUDS = [
 ];
 
 /**
- * Pot bunga plum (8 detik, loop mulus): pot memantul pelan dengan squash & stretch, pohon
+ * Pot bunga plum (8 detik, loop mulus): pot diam, pohon
  * mengayun dari pangkal (makin ke ujung makin besar, dengan jeda) dan tiap bunga berputar
  * kecil serta berdenyut dalam fase berbeda, kuncup membesar-mengecil bergantian.
  */
@@ -34,11 +34,6 @@ export const LNYVasbunga: React.FC<SceneProps> = ({ background }) => {
   const { durationInFrames } = useVideoConfig();
   const u = frame / durationInFrames;
 
-  const b = bounce(u, 2);
-  const sq = Math.pow(1 - b, 4);
-  const lift = 22 * b;
-  const sx = 1 + 0.03 * sq - 0.01 * b;
-  const sy = 1 - 0.05 * sq + 0.02 * b;
   const skew = 2.6 * wave(u, 2, 0.4) + 0.8 * wave(u, 4, 1.3);
   const lean = 1.2 * wave(u, 1, 0.9);
 
@@ -46,7 +41,7 @@ export const LNYVasbunga: React.FC<SceneProps> = ({ background }) => {
     <Stage background={background}>
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
-        <g transform={tf(540, 1040, { ty: -lift, sx, sy })}>
+        <g>
           {parts.bodyVas}
           {parts.innerPot}
           <g transform={`translate(540 780) rotate(${lean}) skewX(${skew}) translate(-540 -780)`}>

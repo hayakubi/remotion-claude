@@ -12,7 +12,7 @@ const S = 0.9;
  * Kepala kambing polos (8 detik, loop mulus): menggeleng riang sambil memantul 4 kali per
  * loop. Kepala miring lebar dengan squash & stretch, telinga mengepak keras dan bergantian,
  * tanduk dan jambul tertinggal, mata tersenyum terangkat, pipi merona berdenyut, hidung
- * mengendus dan mulut mengunyah.
+ * mengendus.
  */
 export const LNYKambing3: React.FC<SceneProps> = ({ background }) => {
   const frame = useCurrentFrame();
@@ -34,7 +34,6 @@ export const LNYKambing3: React.FC<SceneProps> = ({ background }) => {
   const eyes = -6 * b;
   const blush = 1 + 0.1 * (0.5 + 0.5 * wave(u, 4, 0.8));
   const nose = 1 + 0.07 * (0.5 + 0.5 * wave(u, 8, 0.3));
-  const chew = 1 + 0.8 * (0.5 + 0.5 * wave(u, 4, -0.5));
 
   return (
     <Stage background={background}>
@@ -53,7 +52,7 @@ export const LNYKambing3: React.FC<SceneProps> = ({ background }) => {
             </g>
             <g transform={tf(333, 695, { sx: blush, sy: blush })}>{nested.blush}</g>
             <g transform={tf(741, 682, { sx: blush, sy: blush })}>{nested.blush2}</g>
-            <g transform={tf(537, 748, { sy: chew })}>{nested.mulut}</g>
+            {nested.mulut}
             <g transform={tf(539, 720, { sx: nose, sy: nose })}>
               {nested.pinkHidung}
               {nested.hidung}

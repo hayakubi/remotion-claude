@@ -1,6 +1,7 @@
 // Render semua komposisi untuk microstock.
 //   npm run render:solid  -> out/<Id>.mp4  (H.264, latar gradasi)
 //   npm run render:alpha  -> out/<Id>_alpha.mov  (ProRes 4444, latar transparan)
+//   npm run render:white  -> out/<Id>_white.mp4  (H.264, latar putih polos, tanpa bayangan; untuk Pinterest)
 //   npm run render:alpha4k24  -> out/<Id>_alpha_4k24.mov  (alpha, 2160x2160, 24 fps)
 //   npm run render:alpha1080  -> out/<Id>_alpha_1080.mov  (alpha, 1080x1080, 30 fps)
 import { spawnSync } from "node:child_process";
@@ -21,6 +22,7 @@ mkdirSync("out", { recursive: true });
 // Alpha: latar transparan dan tanpa bayangan lantai.
 const alphaProps = { background: "transparent", shadow: false };
 writeFileSync("out/alpha-props.json", JSON.stringify(alphaProps));
+writeFileSync("out/white-props.json", JSON.stringify({ background: "#FFFFFF", shadow: false }));
 writeFileSync("out/alpha-props-24.json", JSON.stringify({ ...alphaProps, fps: 24 }));
 
 // Varian alpha: nama berkas, berkas props, dan opsi tambahan.
@@ -29,14 +31,19 @@ const ALPHA = {
   alpha4k24: { suffix: "alpha_4k24", props: "out/alpha-props-24.json", extra: [] },
   alpha1080: { suffix: "alpha_1080", props: "out/alpha-props.json", extra: ["--scale=0.5"] },
 };
-if (mode !== "solid" && !ALPHA[mode]) {
+if (mode !== "solid" && mode !== "white" && !ALPHA[mode]) {
   console.error(`Mode tidak dikenal: ${mode}`);
   process.exit(1);
 }
 
 for (const id of ids) {
   const args =
-    mode !== "solid"
+    mode === "white"
+      ? [
+          "remotion", "render", id, `out/${id}_white.mp4`,
+          "--codec=h264", "--crf=12", "--props=out/white-props.json",
+        ]
+      : mode !== "solid"
       ? [
           "remotion", "render", id, `out/${id}_${ALPHA[mode].suffix}.mov`,
           "--codec=prores", "--prores-profile=4444",

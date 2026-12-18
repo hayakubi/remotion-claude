@@ -36,7 +36,6 @@ export const LNYKambing1: React.FC<SceneProps> = ({ background }) => {
   const brow = -7 * b;
   const blushPulse = 1 + 0.09 * (0.5 + 0.5 * wave(u, 4, 0.8));
   const nose = 1 + 0.06 * (0.5 + 0.5 * wave(u, 8, 0.3));
-  const chew = 1 + 0.7 * (0.5 + 0.5 * wave(u, 4, -0.5));
 
   const head = tf(555, 790, { rotate: tilt });
 
@@ -67,7 +66,7 @@ export const LNYKambing1: React.FC<SceneProps> = ({ background }) => {
               {nested.hidungPink}
               {nested.hidung}
             </g>
-            <g transform={tf(557, 665, { sy: chew })}>{nested.mulut}</g>
+            {nested.mulut}
           </g>
         </g>
       </g>
