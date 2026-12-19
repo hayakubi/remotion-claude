@@ -68,6 +68,10 @@ const VAL_MAP = {
   "02-val-mawar2": "plum",
   "02-val-penguin": "blush",
   "02-val-permen": "night",
+  "02-val-pita": "night",
+  "02-val-surat1": "plum",
+  "02-val-surat2": "night",
+  "02-val-toples": "plum",
 };
 
 const out = {};

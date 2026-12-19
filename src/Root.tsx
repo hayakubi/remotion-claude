@@ -40,6 +40,10 @@ import { VALMawar } from "./animations/VALMawar";
 import { VALMawar2 } from "./animations/VALMawar2";
 import { VALPenguin } from "./animations/VALPenguin";
 import { VALPermen } from "./animations/VALPermen";
+import { VALPita } from "./animations/VALPita";
+import { VALSurat1 } from "./animations/VALSurat1";
+import { VALSurat2 } from "./animations/VALSurat2";
+import { VALToples } from "./animations/VALToples";
 import { BACKGROUNDS } from "./backgrounds";
 import { FPS, HEIGHT, LNY_WIDTH, defaultProps, meta } from "./config";
 
@@ -446,6 +450,46 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-permen"] }}
+      />
+      <Composition
+        id="VALPita"
+        component={VALPita}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-pita"] }}
+      />
+      <Composition
+        id="VALSurat1"
+        component={VALSurat1}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-surat1"] }}
+      />
+      <Composition
+        id="VALSurat2"
+        component={VALSurat2}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-surat2"] }}
+      />
+      <Composition
+        id="VALToples"
+        component={VALToples}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-toples"] }}
       />
     </>
   );

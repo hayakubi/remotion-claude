@@ -81,6 +81,10 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `VALMawar2` | 8 dtk | ya | Buket mawar berayun, empat mawar bernapas bergantian, daun mengepak, pita dan tali berayun, kilau bintang |
 | `VALPenguin` | 8 dtk | ya | Penguin memeluk hati berjalan oleng kiri-kanan, kaki bergantian, sayap mengepak, hati berdenyut |
 | `VALPermen` | 8 dtk | ya | Dua lolipop hati berayun berlawanan dari ikatan pita, kepala permen berdenyut bergantian, pita berkibar, kilau bintang |
+| `VALPita` | 8 dtk | ya | Pita melayang dan miring pelan, kedua sayap mengepak, ekor berayun, simpul berdenyut, kilau bintang |
+| `VALSurat1` | 8 dtk | ya | Amplop surat cinta melayang dan miring, hati besar dan kecil berdenyut bergantian, kilau bintang |
+| `VALSurat2` | 8 dtk | ya | Amplop melompat 2x dengan squash and stretch, hati berdenyut, dua hati melayang sambil berputar, kilau bintang |
+| `VALToples` | 8 dtk | ya | Toples bergoyang, tutup merah melompat 2x, lima hati di dalam naik-turun bergantian, pita berayun, kilau bintang |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
