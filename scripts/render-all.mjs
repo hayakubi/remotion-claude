@@ -15,6 +15,7 @@ const ids = [
   "LNYKipas", "LNYLampion", "LNYPerahuemas", "LNYPetasan", "LNYVasbunga",
   "VALBalon", "VALBeruang", "VALBotol", "VALCake", "VALChoco",
   "VALCupid", "VALGift", "VALGiftbox", "VALHeart1", "VALHeart2",
+  "VALHeart3", "VALHeart4", "VALKacamata", "VALKalender", "VALKelinci",
 ];
 
 // Diarsipkan (tidak dirender lagi, lihat src/archive/ArchiveRoot.tsx):

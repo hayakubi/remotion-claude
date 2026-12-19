@@ -30,6 +30,11 @@ import { VALGift } from "./animations/VALGift";
 import { VALGiftbox } from "./animations/VALGiftbox";
 import { VALHeart1 } from "./animations/VALHeart1";
 import { VALHeart2 } from "./animations/VALHeart2";
+import { VALHeart3 } from "./animations/VALHeart3";
+import { VALHeart4 } from "./animations/VALHeart4";
+import { VALKacamata } from "./animations/VALKacamata";
+import { VALKalender } from "./animations/VALKalender";
+import { VALKelinci } from "./animations/VALKelinci";
 import { BACKGROUNDS } from "./backgrounds";
 import { FPS, HEIGHT, LNY_WIDTH, defaultProps, meta } from "./config";
 
@@ -336,6 +341,56 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-heart2"] }}
+      />
+      <Composition
+        id="VALHeart3"
+        component={VALHeart3}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-heart3"] }}
+      />
+      <Composition
+        id="VALHeart4"
+        component={VALHeart4}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-heart4"] }}
+      />
+      <Composition
+        id="VALKacamata"
+        component={VALKacamata}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-kacamata"] }}
+      />
+      <Composition
+        id="VALKalender"
+        component={VALKalender}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-kalender"] }}
+      />
+      <Composition
+        id="VALKelinci"
+        component={VALKelinci}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-kelinci"] }}
       />
     </>
   );

@@ -71,6 +71,11 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `VALGiftbox` | 8 dtk | ya | Kotak kado pita merah melompat 2x, tutup dan pita terangkat lalu menutup, dua loop pita mengepak bergantian, ujung pita mengibas |
 | `VALHeart1` | 8 dtk | ya | Hati besar berdetak ganda sambil bergoyang, kilau berkedip, tiga percikan memancar keluar-masuk |
 | `VALHeart2` | 8 dtk | ya | Dua hati berdetak bergantian sambil melayang berlawanan arah, kilau dan dua percikan memancar |
+| `VALHeart3` | 8 dtk | ya | Dua hati berkait berdetak bergantian dan bergoyang berlawanan arah, tiga percikan memancar |
+| `VALHeart4` | 8 dtk | ya | Hati bersayap melayang, sayap mengepak 4x, hati berdetak, badan miring mengikuti kepakan |
+| `VALKacamata` | 8 dtk | ya | Kacamata hati melompat 2x dengan squash and stretch, kilau bintang berkedip di lensa, percikan memancar |
+| `VALKalender` | 8 dtk | ya | Kalender berayun dari cincin penjilid (cincin diam), hati berdetak, percikan memancar |
+| `VALKelinci` | 8 dtk | ya | Kelinci memeluk hati: melompat, kepala menggeleng, telinga mengepak, ekor mengibas, hati berdenyut, dua hati kecil melayang |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 

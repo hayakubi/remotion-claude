@@ -58,6 +58,11 @@ const VAL_MAP = {
   "02-val-giftbox": "plum",
   "02-val-heart1": "blush",
   "02-val-heart2": "plum",
+  "02-val-heart3": "night",
+  "02-val-heart4": "plum",
+  "02-val-kacamata": "night",
+  "02-val-kalender": "plum",
+  "02-val-kelinci": "night",
 };
 
 const out = {};
