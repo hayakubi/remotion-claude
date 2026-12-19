@@ -25,6 +25,11 @@ import { VALBeruang } from "./animations/VALBeruang";
 import { VALBotol } from "./animations/VALBotol";
 import { VALCake } from "./animations/VALCake";
 import { VALChoco } from "./animations/VALChoco";
+import { VALCupid } from "./animations/VALCupid";
+import { VALGift } from "./animations/VALGift";
+import { VALGiftbox } from "./animations/VALGiftbox";
+import { VALHeart1 } from "./animations/VALHeart1";
+import { VALHeart2 } from "./animations/VALHeart2";
 import { BACKGROUNDS } from "./backgrounds";
 import { FPS, HEIGHT, LNY_WIDTH, defaultProps, meta } from "./config";
 
@@ -281,6 +286,56 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-choco"] }}
+      />
+      <Composition
+        id="VALCupid"
+        component={VALCupid}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-cupid"] }}
+      />
+      <Composition
+        id="VALGift"
+        component={VALGift}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-gift"] }}
+      />
+      <Composition
+        id="VALGiftbox"
+        component={VALGiftbox}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-giftbox"] }}
+      />
+      <Composition
+        id="VALHeart1"
+        component={VALHeart1}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-heart1"] }}
+      />
+      <Composition
+        id="VALHeart2"
+        component={VALHeart2}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-heart2"] }}
       />
     </>
   );

@@ -53,6 +53,11 @@ const VAL_MAP = {
   "02-val-botol": "plum",
   "02-val-cake": "night",
   "02-val-choco": "blush",
+  "02-val-cupid": "night",
+  "02-val-gift": "night",
+  "02-val-giftbox": "plum",
+  "02-val-heart1": "blush",
+  "02-val-heart2": "plum",
 };
 
 const out = {};

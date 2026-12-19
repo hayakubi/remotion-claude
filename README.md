@@ -66,6 +66,11 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `VALBotol` | 8 dtk | ya | Botol hati bergoyang dan melompat kecil, gabus mengetuk, hati di dalam berdenyut, pita mengibas |
 | `VALCake` | 8 dtk | ya | Cupcake ceri melompat 2x, krim bergoyang seperti jeli, ceri memantul, batang mengayun, meses berputar dan berdenyut |
 | `VALChoco` | 8 dtk | ya | Kotak cokelat hati bergoyang, tutup membuka-menutup dari engsel (pita ikut), empat cokelat melompat bergantian, ujung pita mengibas |
+| `VALCupid` | 8 dtk | ya | Cupid melayang naik-turun, sayap mengepak 4x, kaki menendang bergantian, kepala mengangguk, anak panah ditarik lalu dilepas dengan ujung hati berdenyut |
+| `VALGift` | 8 dtk | ya | Kado hati melompat 2x dengan squash & stretch, tutup terangkat dengan jeda, pita besar mengepak, ujung pita mengibas |
+| `VALGiftbox` | 8 dtk | ya | Kotak kado pita merah melompat 2x, tutup dan pita terangkat lalu menutup, dua loop pita mengepak bergantian, ujung pita mengibas |
+| `VALHeart1` | 8 dtk | ya | Hati besar berdetak ganda sambil bergoyang, kilau berkedip, tiga percikan memancar keluar-masuk |
+| `VALHeart2` | 8 dtk | ya | Dua hati berdetak bergantian sambil melayang berlawanan arah, kilau dan dua percikan memancar |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
