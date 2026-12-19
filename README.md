@@ -61,6 +61,11 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `LNYPerahuemas` | 8 dtk | ya | Perahu emas melompat 2x dengan squash & stretch, gumpalan emas berdenyut, kilau berkedip, tiga percikan memancar bergantian |
 | `LNYPetasan` | 8 dtk | ya | Petasan gantung berayun pendulum; tali, selongsong, manik, dan rumbai satu rantai sinkron, selongsong bergoyang tipis (urutan layer sesuai SVG asli) |
 | `LNYVasbunga` | 8 dtk | ya | Pot diam; pohon mengayun dari pangkal, tiap bunga berputar dan berdenyut berbeda fase, kuncup membesar-mengecil |
+| `VALBalon` | 8 dtk | ya | Tiga balon hati berayun dari simpul pita dengan fase berbeda, balon bernapas, pita mengibas |
+| `VALBeruang` | 8 dtk | ya | Beruang memeluk hati melompat 2x dengan squash & stretch, kepala menggeleng, telinga mengepak, hati berdenyut (tangan ikut), dua hati kecil melayang |
+| `VALBotol` | 8 dtk | ya | Botol hati bergoyang dan melompat kecil, gabus mengetuk, hati di dalam berdenyut, pita mengibas |
+| `VALCake` | 8 dtk | ya | Cupcake ceri melompat 2x, krim bergoyang seperti jeli, ceri memantul, batang mengayun, meses berputar dan berdenyut |
+| `VALChoco` | 8 dtk | ya | Kotak cokelat hati bergoyang, tutup membuka-menutup dari engsel (pita ikut), empat cokelat melompat bergantian, ujung pita mengibas |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 

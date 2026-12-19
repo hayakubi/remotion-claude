@@ -20,6 +20,11 @@ import { LNYLampion } from "./animations/LNYLampion";
 import { LNYPerahuemas } from "./animations/LNYPerahuemas";
 import { LNYPetasan } from "./animations/LNYPetasan";
 import { LNYVasbunga } from "./animations/LNYVasbunga";
+import { VALBalon } from "./animations/VALBalon";
+import { VALBeruang } from "./animations/VALBeruang";
+import { VALBotol } from "./animations/VALBotol";
+import { VALCake } from "./animations/VALCake";
+import { VALChoco } from "./animations/VALChoco";
 import { BACKGROUNDS } from "./backgrounds";
 import { FPS, HEIGHT, LNY_WIDTH, defaultProps, meta } from "./config";
 
@@ -226,6 +231,56 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-vasbunga"] }}
+      />
+      <Composition
+        id="VALBalon"
+        component={VALBalon}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-balon"] }}
+      />
+      <Composition
+        id="VALBeruang"
+        component={VALBeruang}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-beruang"] }}
+      />
+      <Composition
+        id="VALBotol"
+        component={VALBotol}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-botol"] }}
+      />
+      <Composition
+        id="VALCake"
+        component={VALCake}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-cake"] }}
+      />
+      <Composition
+        id="VALChoco"
+        component={VALChoco}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-choco"] }}
       />
     </>
   );
