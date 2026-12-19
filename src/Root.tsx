@@ -35,6 +35,11 @@ import { VALHeart4 } from "./animations/VALHeart4";
 import { VALKacamata } from "./animations/VALKacamata";
 import { VALKalender } from "./animations/VALKalender";
 import { VALKelinci } from "./animations/VALKelinci";
+import { VALKucing } from "./animations/VALKucing";
+import { VALMawar } from "./animations/VALMawar";
+import { VALMawar2 } from "./animations/VALMawar2";
+import { VALPenguin } from "./animations/VALPenguin";
+import { VALPermen } from "./animations/VALPermen";
 import { BACKGROUNDS } from "./backgrounds";
 import { FPS, HEIGHT, LNY_WIDTH, defaultProps, meta } from "./config";
 
@@ -391,6 +396,56 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-kelinci"] }}
+      />
+      <Composition
+        id="VALKucing"
+        component={VALKucing}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-kucing"] }}
+      />
+      <Composition
+        id="VALMawar"
+        component={VALMawar}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-mawar"] }}
+      />
+      <Composition
+        id="VALMawar2"
+        component={VALMawar2}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-mawar2"] }}
+      />
+      <Composition
+        id="VALPenguin"
+        component={VALPenguin}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-penguin"] }}
+      />
+      <Composition
+        id="VALPermen"
+        component={VALPermen}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-permen"] }}
       />
     </>
   );

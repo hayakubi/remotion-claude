@@ -76,6 +76,11 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `VALKacamata` | 8 dtk | ya | Kacamata hati melompat 2x dengan squash and stretch, kilau bintang berkedip di lensa, percikan memancar |
 | `VALKalender` | 8 dtk | ya | Kalender berayun dari cincin penjilid (cincin diam), hati berdetak, percikan memancar |
 | `VALKelinci` | 8 dtk | ya | Kelinci memeluk hati: melompat, kepala menggeleng, telinga mengepak, ekor mengibas, hati berdenyut, dua hati kecil melayang |
+| `VALKucing` | 8 dtk | ya | Kucing memeluk hati: melompat 2x, kepala miring, kumis bergerak, hati berdenyut, hati kecil melayang |
+| `VALMawar` | 8 dtk | ya | Setangkai mawar meliuk dari pangkal, kelopak bernapas, dua daun mengepak, kilau bintang berkedip |
+| `VALMawar2` | 8 dtk | ya | Buket mawar berayun, empat mawar bernapas bergantian, daun mengepak, pita dan tali berayun, kilau bintang |
+| `VALPenguin` | 8 dtk | ya | Penguin memeluk hati berjalan oleng kiri-kanan, kaki bergantian, sayap mengepak, hati berdenyut |
+| `VALPermen` | 8 dtk | ya | Dua lolipop hati berayun berlawanan dari ikatan pita, kepala permen berdenyut bergantian, pita berkibar, kilau bintang |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 

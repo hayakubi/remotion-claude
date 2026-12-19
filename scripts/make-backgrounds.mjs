@@ -63,6 +63,11 @@ const VAL_MAP = {
   "02-val-kacamata": "night",
   "02-val-kalender": "plum",
   "02-val-kelinci": "night",
+  "02-val-kucing": "plum",
+  "02-val-mawar": "night",
+  "02-val-mawar2": "plum",
+  "02-val-penguin": "blush",
+  "02-val-permen": "night",
 };
 
 const out = {};
