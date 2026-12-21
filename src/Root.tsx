@@ -44,6 +44,12 @@ import { VALPita } from "./animations/VALPita";
 import { VALSurat1 } from "./animations/VALSurat1";
 import { VALSurat2 } from "./animations/VALSurat2";
 import { VALToples } from "./animations/VALToples";
+import { LNYLampionPop } from "./animations/pop/LNYLampionPop";
+import { LNYAngpaoPop } from "./animations/pop/LNYAngpaoPop";
+import { LNYKantongPop } from "./animations/pop/LNYKantongPop";
+import { LNYKipasPop } from "./animations/pop/LNYKipasPop";
+import { LNYPerahuemasPop } from "./animations/pop/LNYPerahuemasPop";
+import { POP_FRAMES } from "./animations/pop/popMotion";
 import { BACKGROUNDS } from "./backgrounds";
 import { FPS, HEIGHT, LNY_WIDTH, defaultProps, meta } from "./config";
 
@@ -490,6 +496,56 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-toples"] }}
+      />
+      <Composition
+        id="LNYLampionPop"
+        component={LNYLampionPop}
+        durationInFrames={POP_FRAMES} // 6 detik, non-loop (pop in/out)
+        calculateMetadata={meta(POP_FRAMES)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-lampion"] }}
+      />
+      <Composition
+        id="LNYAngpaoPop"
+        component={LNYAngpaoPop}
+        durationInFrames={POP_FRAMES} // 6 detik, non-loop (pop in/out)
+        calculateMetadata={meta(POP_FRAMES)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-angpao"] }}
+      />
+      <Composition
+        id="LNYKantongPop"
+        component={LNYKantongPop}
+        durationInFrames={POP_FRAMES} // 6 detik, non-loop (pop in/out)
+        calculateMetadata={meta(POP_FRAMES)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-kantong"] }}
+      />
+      <Composition
+        id="LNYKipasPop"
+        component={LNYKipasPop}
+        durationInFrames={POP_FRAMES} // 6 detik, non-loop (pop in/out)
+        calculateMetadata={meta(POP_FRAMES)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-kipas"] }}
+      />
+      <Composition
+        id="LNYPerahuemasPop"
+        component={LNYPerahuemasPop}
+        durationInFrames={POP_FRAMES} // 6 detik, non-loop (pop in/out)
+        calculateMetadata={meta(POP_FRAMES)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-perahuemas"] }}
       />
     </>
   );

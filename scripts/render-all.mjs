@@ -18,6 +18,7 @@ const ids = [
   "VALHeart3", "VALHeart4", "VALKacamata", "VALKalender", "VALKelinci",
   "VALKucing", "VALMawar", "VALMawar2", "VALPenguin", "VALPermen",
   "VALPita", "VALSurat1", "VALSurat2", "VALToples",
+  "LNYLampionPop", "LNYAngpaoPop", "LNYKantongPop", "LNYKipasPop", "LNYPerahuemasPop",
 ];
 
 // Diarsipkan (tidak dirender lagi, lihat src/archive/ArchiveRoot.tsx):
@@ -41,7 +42,9 @@ if (mode !== "solid" && mode !== "white" && !ALPHA[mode]) {
   process.exit(1);
 }
 
-for (const id of ids) {
+// Saringan opsional: `npm run render:alpha -- Pop` hanya merender id yang mengandung "Pop".
+const filter = process.argv[3];
+for (const id of ids.filter((i) => !filter || i.includes(filter))) {
   const args =
     mode === "white"
       ? [

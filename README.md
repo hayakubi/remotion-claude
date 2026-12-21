@@ -92,6 +92,14 @@ Semua komposisi punya dua props yang bisa diubah di Studio:
 - Latar tiap komposisi: `src/backgrounds.ts`, dibuat otomatis dari warna dominan SVG oleh `scripts/make-backgrounds.mjs`. Jalankan ulang script itu setelah menambah objek baru, lalu pasang latarnya di `Root.tsx` (`defaultProps`).
 - `shadow`: bayangan lembut di bawah objek yang berdiri di lantai (`true`/`false`). Tidak berpengaruh pada `LNYGapura`, `LNYIkan`, `LNYJeruk`, `LNYKambing1`, `LNYKambing2`, `FirecrackerCalendar`, `TripleBaloon`, `BaloonFace`, `LampuDisko`, `PetasanGantung`, `Terompet`, `Jam`, `PartyBlow`, `Permen`, `PetasanLuncur`, `Pita`, `Tomat`, `Paprika`, `Radish`, `Terong`, `Wortel`, `Kol`, `Kentang`, `Timun`, `Ubiungu`, `Brokoli`, `Cabai`, `BawangBombai`, `BawangPutih`, `LNYAngpao`, `LNYAwan`, `LNYBarongsai`, `LNYBunga`, dan `LNYCoin` karena semuanya melayang atau menggantung
 
+## Non-loop (pop in/out)
+
+`LNYLampionPop`, `LNYAngpaoPop`, `LNYKantongPop`, `LNYKipasPop`, `LNYPerahuemasPop`: 6 detik, 3840x2160. Masuk (±1 dtk), diam (±4 dtk), keluar (±1 dtk); frame pertama kosong. Helper ada di `src/animations/pop/popMotion.ts`.
+
+```bash
+npm run render:alpha -- Pop   # hanya versi non-loop (berlaku juga untuk mode lain)
+```
+
 ## Mulai
 
 ```bash
