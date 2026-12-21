@@ -49,3 +49,20 @@ export const settle = (t: number, start: number, amp: number, period = 24, decay
 /** Squash singkat (0..1..0) di sekitar momen mendarat. */
 export const squash = (t: number, at: number, dur = 10): number =>
   t <= at || t >= at + dur ? 0 : Math.sin((Math.PI * (t - at)) / dur);
+
+export const ACCENT = 88; // aksi kecil di tengah bagian diam
+
+/** Gerak hidup saat diam: sinus yang mulai setelah masuk dan mereda sebelum pop out. */
+export const idle = (t: number, period: number, phase = 0): number => {
+  const env = seg(t, 32, 18, Easing.inOut(Easing.sin)) * (1 - seg(t, OUT - 16, 16, Easing.inOut(Easing.sin)));
+  return env * Math.sin((2 * Math.PI * t) / period + phase);
+};
+
+/** Lompatan kecil: jongkok (anticipation), melompat dalam lengkung, lalu gepeng saat mendarat. */
+export const hop = (t: number, at = ACCENT): { lift: number; sq: number } => {
+  const air = seg(t, at + 7, 18, Easing.linear);
+  return {
+    lift: 4 * air * (1 - air),
+    sq: squash(t, at, 9) - 0.5 * squash(t, at + 7, 10) + 0.8 * squash(t, at + 25, 11),
+  };
+};

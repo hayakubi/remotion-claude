@@ -94,7 +94,7 @@ Semua komposisi punya dua props yang bisa diubah di Studio:
 
 ## Non-loop (pop in/out)
 
-`LNYLampionPop`, `LNYAngpaoPop`, `LNYKantongPop`, `LNYKipasPop`, `LNYPerahuemasPop`: 6 detik, 3840x2160. Masuk (±1 dtk), diam (±4 dtk), keluar (±1 dtk); frame pertama kosong. Helper ada di `src/animations/pop/popMotion.ts`.
+`LNYLampionPop`, `LNYAngpaoPop`, `LNYKantongPop`, `LNYKipasPop`, `LNYPerahuemasPop`: 6 detik, 3840x2160. Masuk (±1 dtk), diam dengan gerak halus dan satu aksi kecil di tengah (±4 dtk), keluar (±1 dtk); frame pertama kosong. Helper ada di `src/animations/pop/popMotion.ts`.
 
 ```bash
 npm run render:alpha -- Pop   # hanya versi non-loop (berlaku juga untuk mode lain)

@@ -3,7 +3,7 @@ import { Easing } from "remotion";
 import { Stage } from "../../components/Stage";
 import { defs, nested, parts } from "../../svg/01-LNY-lampion";
 import { tf } from "../../utils";
-import { OUT, pop, seg, settle, useT } from "./popMotion";
+import { ACCENT, OUT, idle, pop, seg, settle, useT } from "./popMotion";
 import type { SceneProps } from "../../types";
 
 const S = 0.9;
@@ -18,9 +18,10 @@ export const LNYLampionPop: React.FC<SceneProps> = ({ background }) => {
   const knot = pop(t, { at: 16, out: OUT + 3, over: 1.4 });
   const tassel = pop(t, { at: 20, out: OUT, over: 1.5 });
 
-  const swing = settle(t, 8, 9, 40, 34);
-  const knotSwing = settle(t, 20, 9, 30, 30);
-  const tasselSwing = settle(t, 26, 16, 26, 34);
+  const swing = settle(t, 8, 9, 40, 34) + 3.5 * idle(t, 52) + settle(t, ACCENT, 8, 34, 28) * (1 - seg(t, OUT - 14, 14, Easing.linear));
+  const breathe = 1 + 0.025 * idle(t, 34);
+  const knotSwing = settle(t, 20, 9, 30, 30) + 4 * idle(t, 52, -1) + settle(t, ACCENT + 4, 7, 30, 24) * (1 - seg(t, OUT - 14, 14, Easing.linear));
+  const tasselSwing = settle(t, 26, 16, 26, 34) + 6 * idle(t, 52, -2) + settle(t, ACCENT + 8, 12, 26, 24) * (1 - seg(t, OUT - 14, 14, Easing.linear));
 
   return (
     <Stage background={background}>
@@ -37,7 +38,7 @@ export const LNYLampionPop: React.FC<SceneProps> = ({ background }) => {
             <g transform={tf(540, 912, { rotate: tasselSwing, sx: tassel, sy: tassel })}>{nested.rumbai}</g>
             <g transform={tf(540, 909, { sx: tassel, sy: tassel })}>{nested.lingkaran}</g>
           </g>
-          <g transform={tf(541, 419, { sx: body, sy: body })}>{parts.bodyLampion}</g>
+          <g transform={tf(541, 419, { sx: body * breathe, sy: body })}>{parts.bodyLampion}</g>
           <g transform={tf(541, 200, { sx: capTop, sy: capTop })}>
             {parts.taliAtas}
             {parts.tutupKuningAtas}
