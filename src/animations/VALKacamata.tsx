@@ -3,7 +3,7 @@ import { useCurrentFrame, useVideoConfig } from "remotion";
 import { Stage } from "../components/Stage";
 import { defs, parts } from "../svg/02-val-kacamata";
 import { TAU, tf } from "../utils";
-import { bounce, wave } from "./lnyMotion";
+import { wave } from "./lnyMotion";
 import type { SceneProps } from "../types";
 
 const S = 0.9;
@@ -15,8 +15,7 @@ const SPLASH = [
 const STAR = "M0,-34 C4,-10 10,-4 34,0 C10,4 4,10 0,34 C-4,10 -10,4 -34,0 C-10,-4 -4,-10 0,-34Z";
 
 /**
- * Kacamata hati (8 detik, loop mulus): kacamata melompat 2 kali per loop dengan squash &
- * stretch dan miring bergantian, kilau bintang berkedip di kedua lensa dengan fase berbeda,
+ * Kacamata hati (8 detik, loop mulus): kacamata melayang naik-turun sambil miring bergantian, kilau bintang berkedip di kedua lensa dengan fase berbeda,
  * tiga percikan memancar keluar lalu kembali.
  */
 export const VALKacamata: React.FC<SceneProps> = ({ background }) => {
@@ -24,11 +23,7 @@ export const VALKacamata: React.FC<SceneProps> = ({ background }) => {
   const { durationInFrames } = useVideoConfig();
   const u = frame / durationInFrames;
 
-  const b = bounce(u, 2);
-  const sq = Math.pow(1 - b, 4);
-  const lift = 36 * b;
-  const sx = 1 + 0.05 * sq - 0.015 * b;
-  const sy = 1 - 0.075 * sq + 0.03 * b;
+  const hover = 18 * wave(u, 2, 0.3);
   const tilt = 5 * wave(u, 2, 0.5) + 1.2 * wave(u, 4, 1.0);
 
   const glint = (ph: number) => Math.pow(0.5 + 0.5 * Math.sin(TAU * 2 * u + ph), 3);
@@ -39,7 +34,7 @@ export const VALKacamata: React.FC<SceneProps> = ({ background }) => {
     <Stage background={background}>
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
-        <g transform={tf(540, 860, { ty: -lift, rotate: tilt, sx, sy })}>
+        <g transform={tf(540, 860, { ty: hover, rotate: tilt })}>
           {parts.penghubung}
           {parts.frameR}
           {parts.kacaR}

@@ -3,7 +3,7 @@ import { useCurrentFrame, useVideoConfig } from "remotion";
 import { Stage } from "../components/Stage";
 import { defs, kids, parts } from "../svg/02-val-cake";
 import { tf } from "../utils";
-import { bounce, wave } from "./lnyMotion";
+import { wave } from "./lnyMotion";
 import type { SceneProps } from "../types";
 
 const S = 0.9;
@@ -12,25 +12,20 @@ const SPRINKLES = [
 ];
 
 /**
- * Cupcake ceri (8 detik, loop mulus): cupcake melompat 2 kali per loop dengan squash &
- * stretch. Krim di atas bergoyang seperti jeli (terlambat dari wadahnya), ceri memantul
- * dan batangnya mengayun, meses berputar dan berdenyut bergantian.
+ * Cupcake ceri (8 detik, loop mulus): cupcake melayang pelan sambil bergoyang. Krim di atas
+ * bergoyang seperti jeli (terlambat dari wadahnya), ceri dan batangnya mengayun, meses
+ * berputar dan berdenyut bergantian.
  */
 export const VALCake: React.FC<SceneProps> = ({ background }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const u = frame / durationInFrames;
 
-  const b = bounce(u, 2);
-  const sq = Math.pow(1 - b, 4);
-  const lift = 34 * b;
-  const sx = 1 + 0.045 * sq - 0.014 * b;
-  const sy = 1 - 0.07 * sq + 0.03 * b;
+  const hover = 16 * wave(u, 2, 0.3);
+  const rock = 2.2 * wave(u, 2, 0.8);
 
-  const jelly = bounce(u, 2, 0.5);
-  const jsq = Math.pow(1 - jelly, 3);
-  const topSy = 1 - 0.03 * jsq + 0.02 * jelly;
-  const topSx = 1 + 0.025 * jsq;
+  const topSy = 1 + 0.025 * wave(u, 2, 1.2);
+  const topSx = 1 - 0.018 * wave(u, 2, 1.2);
   const topRot = 2.2 * wave(u, 2, 0.4);
 
   const cherry = 4.5 * wave(u, 2, -1.0);
@@ -43,7 +38,7 @@ export const VALCake: React.FC<SceneProps> = ({ background }) => {
     <Stage background={background}>
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
-        <g transform={tf(544, 1045, { ty: -lift, sx, sy })}>
+        <g transform={tf(544, 1045, { ty: hover, rotate: rock })}>
           {parts.cupCake}
           <g transform={tf(540, 760, { rotate: topRot, sx: topSx, sy: topSy })}>
             {parts.cake}

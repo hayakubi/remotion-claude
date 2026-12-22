@@ -14,20 +14,19 @@ const Twinkle: React.FC<{ x: number; y: number; k: number; size?: number; fill?:
 void bounce; void wave; void TAU; void tf; void Twinkle;
 
 /**
- * Kucing memeluk hati (8 detik, loop mulus): melompat kecil 2x dengan squash & stretch,
- * kepala miring, kumis bergerak-gerak bergantian, hati dalam pelukan berdenyut (tangan ikut),
- * hati kecil melayang di samping.
+ * Kucing memeluk hati (8 detik, loop mulus): badan bergoyang pelan dan bernapas, kepala
+ * miring, kumis bergerak-gerak bergantian, hati dalam pelukan berdenyut (tangan tetap
+ * menempel di badan), hati kecil melayang di samping.
  */
 export const VALKucing: React.FC<SceneProps> = ({ background }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const u = frame / durationInFrames;
 
-  const b = bounce(u, 2);
-  const sq = Math.pow(1 - b, 4);
-  const lift = 30 * b;
-  const sx = 1 + 0.045 * sq - 0.015 * b;
-  const sy = 1 - 0.065 * sq + 0.03 * b;
+  const rock = 2.4 * wave(u, 2, 0.5);
+  const breathe = 0.012 * wave(u, 4, 0.2);
+  const sx = 1 - breathe;
+  const sy = 1 + breathe;
   const head = 4 * wave(u, 1, 0.4) + 1.2 * wave(u, 2, 1.0);
   const beat = 0.5 + 0.5 * Math.sin(TAU * 4 * u);
   const hb = 1 + 0.035 * Math.pow(beat, 3);
@@ -43,7 +42,7 @@ export const VALKucing: React.FC<SceneProps> = ({ background }) => {
     <Stage background={background}>
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
-        <g transform={tf(470, 1000, { ty: -lift, sx, sy })}>
+        <g transform={tf(470, 1000, { rotate: rock, sx, sy })}>
           {parts.body}
           <g transform={tf(454, 720, { rotate: head })}>
             {parts.head}
@@ -53,11 +52,9 @@ export const VALKucing: React.FC<SceneProps> = ({ background }) => {
             <g transform={tf(165, 513, { rotate: -tw(0.4) })}>{parts.kumisLT}</g>
             <g transform={tf(172, 580, { rotate: -tw(1.2) })}>{parts.kumisLB}</g>
           </g>
-          <g transform={tf(483, 800, { sx: hb, sy: hb })}>
-            {parts.heartHug}
-            {parts.handL}
-            {parts.handR}
-          </g>
+          <g transform={tf(483, 800, { sx: hb, sy: hb })}>{parts.heartHug}</g>
+          {parts.handL}
+          {parts.handR}
         </g>
         <g transform={tf(933, 439, hv)}>{parts.heartOrnament}</g>
       </g>

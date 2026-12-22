@@ -53,11 +53,9 @@ export const VALKelinci: React.FC<SceneProps> = ({ background }) => {
           {parts.body}
           {parts.legR}
           {parts.legL}
-          <g transform={tf(420, 810, { sx: hb, sy: hb })}>
-            {parts.heartHug}
-            {parts.handL}
-            {parts.handR}
-          </g>
+          <g transform={tf(420, 810, { sx: hb, sy: hb })}>{parts.heartHug}</g>
+          {parts.handL}
+          {parts.handR}
         </g>
         <g transform={tf(874, 584, hr(0.4))}>{parts.heartB}</g>
         <g transform={tf(823, 416, hr(2.6))}>{parts.heartT}</g>

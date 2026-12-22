@@ -3,34 +3,31 @@ import { useCurrentFrame, useVideoConfig } from "remotion";
 import { Stage } from "../components/Stage";
 import { defs, parts } from "../svg/02-val-beruang";
 import { TAU, tf } from "../utils";
-import { bounce, wave } from "./lnyMotion";
+import { wave } from "./lnyMotion";
 import type { SceneProps } from "../types";
 
 const S = 0.9;
 
 /**
- * Beruang memeluk hati (8 detik, loop mulus): melompat kecil 2 kali per loop dengan squash
- * & stretch, kepala menggeleng mengikuti lompatan, telinga mengepak dengan jeda, hati dalam
- * pelukan berdenyut seperti detak jantung (tangan ikut mengembang), dua hati kecil di
- * samping melayang naik-turun sambil berputar.
+ * Beruang memeluk hati (8 detik, loop mulus): badan bergoyang pelan dan bernapas, kepala
+ * menggeleng, telinga mengepak dengan jeda, hati dalam pelukan berdenyut (tangan tetap
+ * menempel di badan), dua hati kecil di samping melayang naik-turun sambil berputar.
  */
 export const VALBeruang: React.FC<SceneProps> = ({ background }) => {
   const frame = useCurrentFrame();
   const { durationInFrames } = useVideoConfig();
   const u = frame / durationInFrames;
 
-  const b = bounce(u, 2);
-  const sq = Math.pow(1 - b, 4);
-  const lift = 30 * b;
-  const sx = 1 + 0.045 * sq - 0.015 * b;
-  const sy = 1 - 0.065 * sq + 0.03 * b;
+  const rock = 2.4 * wave(u, 2, 0.5);
+  const breathe = 0.012 * wave(u, 4, 0.2);
+  const sx = 1 - breathe;
+  const sy = 1 + breathe;
 
   const head = 4.5 * wave(u, 1, 0.3) + 1.2 * wave(u, 2, 1.1);
   const earR = -9 * wave(u, 2, -1.0);
   const earL = 9 * wave(u, 2, -1.0 + 0.8);
   const beat = 0.5 + 0.5 * Math.sin(TAU * 4 * u);
   const hb = 1 + 0.035 * Math.pow(beat, 3);
-  const arm = 3 * wave(u, 2, 0.8);
 
   const hr = (ph: number) => ({
     ty: -16 * wave(u, 1, ph),
@@ -43,7 +40,7 @@ export const VALBeruang: React.FC<SceneProps> = ({ background }) => {
     <Stage background={background}>
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
-        <g transform={tf(570, 1000, { ty: -lift, sx, sy })}>
+        <g transform={tf(570, 1000, { rotate: rock, sx, sy })}>
           {parts.body}
           <g transform={tf(560, 560, { rotate: head })}>
             <g transform={tf(700, 240, { rotate: earR })}>{parts.earR}</g>
@@ -51,11 +48,9 @@ export const VALBeruang: React.FC<SceneProps> = ({ background }) => {
             {parts.baseHead}
             {parts.face}
           </g>
-          <g transform={tf(570, 760, { sx: hb, sy: hb })}>
-            {parts.heart}
-            <g transform={tf(448, 740, { rotate: -arm })}>{parts.handL}</g>
-            <g transform={tf(721, 700, { rotate: arm })}>{parts.handR}</g>
-          </g>
+          <g transform={tf(570, 760, { sx: hb, sy: hb })}>{parts.heart}</g>
+          {parts.handL}
+          {parts.handR}
           {parts.pawL}
           {parts.pawR}
         </g>

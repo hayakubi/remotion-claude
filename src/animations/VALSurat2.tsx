@@ -14,8 +14,8 @@ const Twinkle: React.FC<{ x: number; y: number; k: number; size?: number; fill?:
 void bounce; void wave; void TAU; void tf; void Twinkle;
 
 /**
- * Surat dengan hati melayang (8 detik, loop mulus): amplop melompat 2x dengan squash &
- * stretch, hati di amplop berdenyut, dua hati melayang naik-turun sambil berputar dan
+ * Surat dengan hati melayang (8 detik, loop mulus): amplop melayang naik-turun sambil miring
+ * pelan, hati di amplop berdenyut, dua hati melayang naik-turun sambil berputar dan
  * berdenyut, kilau bintang berkedip.
  */
 export const VALSurat2: React.FC<SceneProps> = ({ background }) => {
@@ -23,11 +23,8 @@ export const VALSurat2: React.FC<SceneProps> = ({ background }) => {
   const { durationInFrames } = useVideoConfig();
   const u = frame / durationInFrames;
 
-  const b = bounce(u, 2);
-  const sq = Math.pow(1 - b, 4);
-  const lift = 26 * b;
-  const sx = 1 + 0.04 * sq - 0.012 * b;
-  const sy = 1 - 0.06 * sq + 0.025 * b;
+  const hover = 20 * wave(u, 2, 0.3);
+  const tilt = 3 * wave(u, 1, 0.8);
   const beat = Math.pow(0.5 + 0.5 * Math.sin(TAU * 4 * u), 3);
   const fl = (ph: number, a: number) => ({
     ty: -a * wave(u, 1, ph),
@@ -41,7 +38,7 @@ export const VALSurat2: React.FC<SceneProps> = ({ background }) => {
     <Stage background={background}>
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
-        <g transform={tf(538, 1000, { ty: -lift, sx, sy })}>
+        <g transform={tf(538, 655, { ty: hover, rotate: tilt })}>
           {parts.letter}
           <g transform={tf(535, 677, { sx: 1 + 0.08 * beat, sy: 1 + 0.08 * beat })}>{parts.letterHeart}</g>
         </g>

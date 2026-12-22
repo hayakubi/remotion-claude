@@ -62,29 +62,29 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `LNYPetasan` | 8 dtk | ya | Petasan gantung berayun pendulum; tali, selongsong, manik, dan rumbai satu rantai sinkron, selongsong bergoyang tipis (urutan layer sesuai SVG asli) |
 | `LNYVasbunga` | 8 dtk | ya | Pot diam; pohon mengayun dari pangkal, tiap bunga berputar dan berdenyut berbeda fase, kuncup membesar-mengecil |
 | `VALBalon` | 8 dtk | ya | Tiga balon hati berayun dari simpul pita dengan fase berbeda, balon bernapas, pita mengibas |
-| `VALBeruang` | 8 dtk | ya | Beruang memeluk hati melompat 2x dengan squash & stretch, kepala menggeleng, telinga mengepak, hati berdenyut (tangan ikut), dua hati kecil melayang |
-| `VALBotol` | 8 dtk | ya | Botol hati bergoyang dan melompat kecil, gabus mengetuk, hati di dalam berdenyut, pita mengibas |
-| `VALCake` | 8 dtk | ya | Cupcake ceri melompat 2x, krim bergoyang seperti jeli, ceri memantul, batang mengayun, meses berputar dan berdenyut |
+| `VALBeruang` | 8 dtk | ya | Beruang memeluk hati: badan bergoyang dan bernapas, kepala menggeleng, telinga mengepak, hati berdenyut (tangan menempel badan), dua hati kecil melayang |
+| `VALBotol` | 8 dtk | ya | Botol hati melayang dan bergoyang, gabus mengetuk, hati di dalam berdenyut, pita mengibas |
+| `VALCake` | 8 dtk | ya | Cupcake ceri melayang dan bergoyang, krim bergoyang seperti jeli, ceri dan batang mengayun, meses berputar dan berdenyut |
 | `VALChoco` | 8 dtk | ya | Kotak cokelat hati bergoyang, tutup membuka-menutup dari engsel (pita ikut), empat cokelat melompat bergantian, ujung pita mengibas |
 | `VALCupid` | 8 dtk | ya | Cupid melayang naik-turun, sayap mengepak 4x, kaki menendang bergantian, kepala mengangguk, anak panah ditarik lalu dilepas dengan ujung hati berdenyut |
-| `VALGift` | 8 dtk | ya | Kado hati melompat 2x dengan squash & stretch, tutup terangkat dengan jeda, pita besar mengepak, ujung pita mengibas |
-| `VALGiftbox` | 8 dtk | ya | Kotak kado pita merah melompat 2x, tutup dan pita terangkat lalu menutup, dua loop pita mengepak bergantian, ujung pita mengibas |
+| `VALGift` | 8 dtk | ya | Kado hati melayang dan bergoyang, tutup menempel badan kotak (tanpa celah), pita besar mengepak, ujung pita mengibas |
+| `VALGiftbox` | 8 dtk | ya | Kotak kado pita merah melayang dan bergoyang, tutup menempel badan kotak, dua loop pita mengepak bergantian, ujung pita mengibas |
 | `VALHeart1` | 8 dtk | ya | Hati besar berdetak ganda sambil bergoyang, kilau berkedip, tiga percikan memancar keluar-masuk |
 | `VALHeart2` | 8 dtk | ya | Dua hati berdetak bergantian sambil melayang berlawanan arah, kilau dan dua percikan memancar |
 | `VALHeart3` | 8 dtk | ya | Dua hati berkait berdetak bergantian dan bergoyang berlawanan arah, tiga percikan memancar |
 | `VALHeart4` | 8 dtk | ya | Hati bersayap melayang, sayap mengepak 4x, hati berdetak, badan miring mengikuti kepakan |
-| `VALKacamata` | 8 dtk | ya | Kacamata hati melompat 2x dengan squash and stretch, kilau bintang berkedip di lensa, percikan memancar |
+| `VALKacamata` | 8 dtk | ya | Kacamata hati melayang dan miring bergantian, kilau bintang berkedip di lensa, percikan memancar |
 | `VALKalender` | 8 dtk | ya | Kalender berayun dari cincin penjilid (cincin diam), hati berdetak, percikan memancar |
 | `VALKelinci` | 8 dtk | ya | Kelinci memeluk hati: melompat, kepala menggeleng, telinga mengepak, ekor mengibas, hati berdenyut, dua hati kecil melayang |
-| `VALKucing` | 8 dtk | ya | Kucing memeluk hati: melompat 2x, kepala miring, kumis bergerak, hati berdenyut, hati kecil melayang |
+| `VALKucing` | 8 dtk | ya | Kucing memeluk hati: badan bergoyang dan bernapas, kepala miring, kumis bergerak, hati berdenyut (tangan menempel badan), hati kecil melayang |
 | `VALMawar` | 8 dtk | ya | Setangkai mawar meliuk dari pangkal, kelopak bernapas, dua daun mengepak, kilau bintang berkedip |
 | `VALMawar2` | 8 dtk | ya | Buket mawar berayun, empat mawar bernapas bergantian, daun mengepak, pita dan tali berayun, kilau bintang |
-| `VALPenguin` | 8 dtk | ya | Penguin memeluk hati berjalan oleng kiri-kanan, kaki bergantian, sayap mengepak, hati berdenyut |
+| `VALPenguin` | 8 dtk | ya | Penguin memeluk hati berjalan oleng kiri-kanan, kaki bergantian, hati berdenyut (sayap menempel badan) |
 | `VALPermen` | 8 dtk | ya | Dua lolipop hati berayun berlawanan dari ikatan pita, kepala permen berdenyut bergantian, pita berkibar, kilau bintang |
 | `VALPita` | 8 dtk | ya | Pita melayang dan miring pelan, kedua sayap mengepak, ekor berayun, simpul berdenyut, kilau bintang |
 | `VALSurat1` | 8 dtk | ya | Amplop surat cinta melayang dan miring, hati besar dan kecil berdenyut bergantian, kilau bintang |
-| `VALSurat2` | 8 dtk | ya | Amplop melompat 2x dengan squash and stretch, hati berdenyut, dua hati melayang sambil berputar, kilau bintang |
-| `VALToples` | 8 dtk | ya | Toples bergoyang, tutup merah melompat 2x, lima hati di dalam naik-turun bergantian, pita berayun, kilau bintang |
+| `VALSurat2` | 8 dtk | ya | Amplop melayang dan miring pelan, hati berdenyut, dua hati melayang sambil berputar, kilau bintang |
+| `VALToples` | 8 dtk | ya | Toples melayang dan bergoyang, tutup menempel, lima hati di dalam naik-turun bergantian, pita berayun, kilau bintang |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
