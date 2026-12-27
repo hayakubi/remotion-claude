@@ -19,6 +19,7 @@ const ids = [
   "VALKucing", "VALMawar", "VALMawar2", "VALPenguin", "VALPermen",
   "VALPita", "VALSurat1", "VALSurat2", "VALToples",
   "IEDBulan", "IEDBulanbintang", "IEDKetupat", "IEDLentera", "IEDMajid1",
+  "IEDMasjid2", "IEDMasjid3", "IEDMuslim", "IEDMuslimah", "IEDPohon", "IEDSurat", "IEDUnta",
   "LNYLampionPop", "LNYAngpaoPop", "LNYKantongPop", "LNYKipasPop", "LNYPerahuemasPop",
 ];
 

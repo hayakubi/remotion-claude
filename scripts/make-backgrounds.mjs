@@ -79,6 +79,7 @@ const IED_BG = {
   emerald: "radial-gradient(circle at 50% 46%, #1F6F58 0%, #0A2F27 100%)",
   midnight: "radial-gradient(circle at 50% 46%, #26407A 0%, #0C1535 100%)",
   cream: "radial-gradient(circle at 50% 46%, #FFF7E0 0%, #F3DCA6 100%)",
+  dusk: "radial-gradient(circle at 50% 46%, #6A4590 0%, #231443 100%)",
 };
 const IED_MAP = {
   "04-ied-bulan": "emerald",
@@ -86,6 +87,13 @@ const IED_MAP = {
   "04-ied-ketupat": "cream",
   "04-ied-lentera": "emerald",
   "04-ied-majid1": "midnight",
+  "04-ied-masjid2": "dusk",
+  "04-ied-masjid3": "midnight",
+  "04-ied-muslim": "midnight",
+  "04-ied-muslimah": "dusk",
+  "04-ied-pohon": "cream",
+  "04-ied-surat": "emerald",
+  "04-ied-unta": "midnight",
 };
 
 const out = {};

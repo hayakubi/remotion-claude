@@ -90,6 +90,13 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `IEDKetupat` | 8 dtk | ya | Ketupat melayang dan bergoyang, empat ujung daun berayun dengan jeda, badan bernapas |
 | `IEDLentera` | 8 dtk | ya | Lentera gantung berayun, rumbai tertinggal, tiga api lilin berkedip |
 | `IEDMajid1` | 8 dtk | ya | Masjid diam (tanpa floating), bulan sabit mengayun, kilau bintang, rumput bergoyang |
+| `IEDMasjid2` | 8 dtk | ya | Jendela lengkung: dua lentera berayun dengan ornamen menjuntai, kilau emas kecil |
+| `IEDMasjid3` | 8 dtk | ya | Masjid statis: bulan sabit bergoyang, rumput melambai, kilau bintang |
+| `IEDMuslim` | 8 dtk | ya | Pria berpeci: napas, kepala mengangguk halus, badan bergoyang pelan |
+| `IEDMuslimah` | 8 dtk | ya | Wanita berhijab: napas, kepala mengangguk halus, badan bergoyang pelan |
+| `IEDPohon` | 8 dtk | ya | Pohon: batang bergoyang, daun berayun bergantian |
+| `IEDSurat` | 8 dtk | ya | Amplop melayang pelan, segel bulan berdenyut, kilau bintang |
+| `IEDUnta` | 8 dtk | ya | Unta berjalan di tempat: siklus kaki, badan naik-turun, kepala dan ekor bergoyang |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 

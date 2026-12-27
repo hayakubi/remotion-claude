@@ -55,6 +55,13 @@ import { IEDBulanbintang } from "./animations/IEDBulanbintang";
 import { IEDKetupat } from "./animations/IEDKetupat";
 import { IEDLentera } from "./animations/IEDLentera";
 import { IEDMajid1 } from "./animations/IEDMajid1";
+import { IEDMasjid2 } from "./animations/IEDMasjid2";
+import { IEDMasjid3 } from "./animations/IEDMasjid3";
+import { IEDMuslim } from "./animations/IEDMuslim";
+import { IEDMuslimah } from "./animations/IEDMuslimah";
+import { IEDPohon } from "./animations/IEDPohon";
+import { IEDSurat } from "./animations/IEDSurat";
+import { IEDUnta } from "./animations/IEDUnta";
 import { BACKGROUNDS } from "./backgrounds";
 import { FPS, HEIGHT, LNY_WIDTH, defaultProps, meta } from "./config";
 
@@ -601,6 +608,76 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-majid1"] }}
+      />
+      <Composition
+        id="IEDMasjid2"
+        component={IEDMasjid2}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-masjid2"] }}
+      />
+      <Composition
+        id="IEDMasjid3"
+        component={IEDMasjid3}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-masjid3"] }}
+      />
+      <Composition
+        id="IEDMuslim"
+        component={IEDMuslim}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-muslim"] }}
+      />
+      <Composition
+        id="IEDMuslimah"
+        component={IEDMuslimah}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-muslimah"] }}
+      />
+      <Composition
+        id="IEDPohon"
+        component={IEDPohon}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-pohon"] }}
+      />
+      <Composition
+        id="IEDSurat"
+        component={IEDSurat}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-surat"] }}
+      />
+      <Composition
+        id="IEDUnta"
+        component={IEDUnta}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-unta"] }}
       />
     </>
   );
