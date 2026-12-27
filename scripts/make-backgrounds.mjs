@@ -41,8 +41,8 @@ const LNY_MAP = {
   "01-LNY-vasbunga": "krem",
 };
 
-// Latar Imlek landscape (03-lnybg-*): ornamen emas di atas palet LNY.
-const LNYBG_MAP = { awan1: "marun", awan2: "navy", lampion: "marun", spark: "hijau" };
+// Latar Imlek (03-lnybg-*): ornamen emas di atas palet LNY.
+const LNYBG_MAP = { awan1: "krem", awan2: "hijau", lampion: "navy", spark: "marun" };
 
 // Set Valentine (02-val-*): palet merah muda dan ungu.
 const VAL_BG = {

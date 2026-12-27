@@ -21,6 +21,7 @@ const ids = [
   "IEDBulan", "IEDBulanbintang", "IEDKetupat", "IEDLentera", "IEDMajid1",
   "IEDMasjid2", "IEDMasjid3", "IEDMuslim", "IEDMuslimah", "IEDPohon", "IEDSurat", "IEDUnta",
   "LNYBgAwan1H", "LNYBgAwan2H", "LNYBgLampionH", "LNYBgSparkH",
+  "LNYBgAwan1P", "LNYBgAwan2P", "LNYBgLampionP", "LNYBgSparkP",
   "LNYLampionPop", "LNYAngpaoPop", "LNYKantongPop", "LNYKipasPop", "LNYPerahuemasPop",
 ];
 

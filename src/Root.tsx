@@ -1,7 +1,7 @@
-import { LNYBgAwan1H } from "./animations/LNYBgAwan1H";
-import { LNYBgAwan2H } from "./animations/LNYBgAwan2H";
-import { LNYBgLampionH } from "./animations/LNYBgLampionH";
-import { LNYBgSparkH } from "./animations/LNYBgSparkH";
+import { LNYBgAwan1H, LNYBgAwan1P } from "./animations/LNYBgAwan1";
+import { LNYBgAwan2H, LNYBgAwan2P } from "./animations/LNYBgAwan2";
+import { LNYBgLampionH, LNYBgLampionP } from "./animations/LNYBgLampion";
+import { LNYBgSparkH, LNYBgSparkP } from "./animations/LNYBgSpark";
 import React from "react";
 import { Composition } from "remotion";
 import { LNYAngpao } from "./animations/LNYAngpao";
@@ -722,6 +722,46 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["03-lnybg-spark_h"] }}
+      />
+      <Composition
+        id="LNYBgAwan1P"
+        component={LNYBgAwan1P}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={HEIGHT} // portrait 2160x3840
+        height={LNY_WIDTH}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["03-lnybg-awan1_p"] }}
+      />
+      <Composition
+        id="LNYBgAwan2P"
+        component={LNYBgAwan2P}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={HEIGHT} // portrait 2160x3840
+        height={LNY_WIDTH}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["03-lnybg-awan2_p"] }}
+      />
+      <Composition
+        id="LNYBgLampionP"
+        component={LNYBgLampionP}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={HEIGHT} // portrait 2160x3840
+        height={LNY_WIDTH}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["03-lnybg-lampion_p"] }}
+      />
+      <Composition
+        id="LNYBgSparkP"
+        component={LNYBgSparkP}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={HEIGHT} // portrait 2160x3840
+        height={LNY_WIDTH}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["03-lnybg-spark_p"] }}
       />
     </>
   );

@@ -97,10 +97,14 @@ Animasi 4K landscape (3840x2160, 30 fps) berbasis [Remotion](https://www.remotio
 | `IEDPohon` | 8 dtk | ya | Pohon: batang bergoyang, daun berayun bergantian |
 | `IEDSurat` | 8 dtk | ya | Amplop melayang pelan, segel bulan berdenyut, kilau bintang |
 | `IEDUnta` | 8 dtk | ya | Unta berjalan di tempat: siklus kaki, badan naik-turun, kepala dan ekor bergoyang |
-| `LNYBgAwan1H` | 8 dtk | ya | Latar Imlek: awan emas di empat sudut hanyut dan bernapas, bintang berkelip |
-| `LNYBgAwan2H` | 8 dtk | ya | Latar Imlek: busur awan bergelombang merambat, kilau berputar dan berdenyut |
-| `LNYBgLampionH` | 8 dtk | ya | Latar Imlek: empat lampion berayun dengan rumbai dan ekor menyusul, awan melayang |
-| `LNYBgSparkH` | 8 dtk | ya | Latar Imlek: sinar tengah bergelombang, kotak bingkai sudut menyala bergantian |
+| `LNYBgAwan1H` | 8 dtk | ya | Latar Imlek landscape: awan emas hanyut pelan, bintang berkelip halus |
+| `LNYBgAwan2H` | 8 dtk | ya | Latar Imlek landscape: busur awan diam dengan kilau cahaya pelan merambat |
+| `LNYBgLampionH` | 8 dtk | ya | Latar Imlek landscape: lampion berayun dengan rumbai dan ekor menyusul, awan melayang |
+| `LNYBgSparkH` | 8 dtk | ya | Latar Imlek landscape: sinar tengah bernapas pelan, kotak bingkai sudut terisi samar |
+| `LNYBgAwan1P` | 8 dtk | ya | Latar Imlek portrait: awan emas hanyut pelan, bintang berkelip halus |
+| `LNYBgAwan2P` | 8 dtk | ya | Latar Imlek portrait: busur awan diam dengan kilau cahaya pelan merambat |
+| `LNYBgLampionP` | 8 dtk | ya | Latar Imlek portrait: lampion berayun dengan rumbai dan ekor menyusul, awan melayang |
+| `LNYBgSparkP` | 8 dtk | ya | Latar Imlek portrait: sinar tengah bernapas pelan, kotak bingkai sudut terisi samar |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 
