@@ -1,6 +1,6 @@
 # remotion-claude
 
-Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), dibuat dari ilustrasi SVG untuk dijual di situs microstock.
+Animasi 4K landscape (3840x2160, 30 fps) berbasis [Remotion](https://www.remotion.dev), dibuat dari ilustrasi SVG untuk dijual di situs microstock.
 
 ## Komposisi
 
@@ -125,8 +125,8 @@ npm run dev            # Remotion Studio untuk preview
 npm run render:solid   # out/<Id>.mp4        H.264, latar gradasi
 npm run render:white   # out/<Id>_white.mp4  H.264, latar putih polos tanpa bayangan (Pinterest)
 npm run render:alpha   # out/<Id>_alpha.mov  ProRes 4444, latar transparan
-npm run render:alpha4k24  # out/<Id>_alpha_4k24.mov  alpha, 2160x2160, 24 fps
-npm run render:alpha1080  # out/<Id>_alpha_1080.mov  alpha, 1080x1080, 30 fps
+npm run render:alpha4k24  # out/<Id>_alpha_4k24.mov  alpha, 3840x2160, 24 fps
+npm run render:alpha1080  # out/<Id>_alpha_1080.mov  alpha, 1920x1080, 30 fps
 ```
 
 Render 4K cukup berat; render satu komposisi saja dengan
