@@ -85,6 +85,11 @@ Animasi 4K persegi (2160x2160, 30 fps) berbasis [Remotion](https://www.remotion.
 | `VALSurat1` | 8 dtk | ya | Amplop surat cinta melayang dan miring, hati besar dan kecil berdenyut bergantian, kilau bintang |
 | `VALSurat2` | 8 dtk | ya | Amplop melayang dan miring pelan, hati berdenyut, dua hati melayang sambil berputar, kilau bintang |
 | `VALToples` | 8 dtk | ya | Toples melayang dan bergoyang, tutup menempel, lima hati di dalam naik-turun bergantian, pita berayun, kilau bintang |
+| `IEDBulan` | 8 dtk | ya | Bulan sabit melayang dan mengayun, tiga bintang berkedip bergantian |
+| `IEDBulanbintang` | 8 dtk | ya | Bulan dan bintang gantung berayun seperti bandul, ayunan sekunder, bintang berputar pelan |
+| `IEDKetupat` | 8 dtk | ya | Ketupat melayang dan bergoyang, empat ujung daun berayun dengan jeda, badan bernapas |
+| `IEDLentera` | 8 dtk | ya | Lentera gantung berayun, rumbai tertinggal, tiga api lilin berkedip |
+| `IEDMajid1` | 8 dtk | ya | Masjid diam (tanpa floating), bulan sabit mengayun, kilau bintang, rumput bergoyang |
 
 Semua komposisi punya dua props yang bisa diubah di Studio:
 

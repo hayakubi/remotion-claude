@@ -74,6 +74,20 @@ const VAL_MAP = {
   "02-val-toples": "plum",
 };
 
+// Set Idul Fitri (04-ied-*): hijau zamrud, biru malam, krem.
+const IED_BG = {
+  emerald: "radial-gradient(circle at 50% 46%, #1F6F58 0%, #0A2F27 100%)",
+  midnight: "radial-gradient(circle at 50% 46%, #26407A 0%, #0C1535 100%)",
+  cream: "radial-gradient(circle at 50% 46%, #FFF7E0 0%, #F3DCA6 100%)",
+};
+const IED_MAP = {
+  "04-ied-bulan": "emerald",
+  "04-ied-bulanbintang": "midnight",
+  "04-ied-ketupat": "cream",
+  "04-ied-lentera": "emerald",
+  "04-ied-majid1": "midnight",
+};
+
 const out = {};
 for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) {
   const id = basename(file, ".svg");
@@ -83,6 +97,10 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) 
   }
   if (id.startsWith("02-val-")) {
     out[id] = VAL_BG[VAL_MAP[id] ?? "plum"];
+    continue;
+  }
+  if (id.startsWith("04-ied-")) {
+    out[id] = IED_BG[IED_MAP[id] ?? "emerald"];
     continue;
   }
   const src = readFileSync(join(inDir, file), "utf8");

@@ -50,6 +50,11 @@ import { LNYKantongPop } from "./animations/pop/LNYKantongPop";
 import { LNYKipasPop } from "./animations/pop/LNYKipasPop";
 import { LNYPerahuemasPop } from "./animations/pop/LNYPerahuemasPop";
 import { POP_FRAMES } from "./animations/pop/popMotion";
+import { IEDBulan } from "./animations/IEDBulan";
+import { IEDBulanbintang } from "./animations/IEDBulanbintang";
+import { IEDKetupat } from "./animations/IEDKetupat";
+import { IEDLentera } from "./animations/IEDLentera";
+import { IEDMajid1 } from "./animations/IEDMajid1";
 import { BACKGROUNDS } from "./backgrounds";
 import { FPS, HEIGHT, LNY_WIDTH, defaultProps, meta } from "./config";
 
@@ -546,6 +551,56 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["01-LNY-perahuemas"] }}
+      />
+      <Composition
+        id="IEDBulan"
+        component={IEDBulan}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-bulan"] }}
+      />
+      <Composition
+        id="IEDBulanbintang"
+        component={IEDBulanbintang}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-bulanbintang"] }}
+      />
+      <Composition
+        id="IEDKetupat"
+        component={IEDKetupat}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-ketupat"] }}
+      />
+      <Composition
+        id="IEDLentera"
+        component={IEDLentera}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-lentera"] }}
+      />
+      <Composition
+        id="IEDMajid1"
+        component={IEDMajid1}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-majid1"] }}
       />
     </>
   );

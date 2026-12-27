@@ -18,6 +18,7 @@ const ids = [
   "VALHeart3", "VALHeart4", "VALKacamata", "VALKalender", "VALKelinci",
   "VALKucing", "VALMawar", "VALMawar2", "VALPenguin", "VALPermen",
   "VALPita", "VALSurat1", "VALSurat2", "VALToples",
+  "IEDBulan", "IEDBulanbintang", "IEDKetupat", "IEDLentera", "IEDMajid1",
   "LNYLampionPop", "LNYAngpaoPop", "LNYKantongPop", "LNYKipasPop", "LNYPerahuemasPop",
 ];
 
