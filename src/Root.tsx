@@ -1,3 +1,7 @@
+import { LNYBgAwan1H } from "./animations/LNYBgAwan1H";
+import { LNYBgAwan2H } from "./animations/LNYBgAwan2H";
+import { LNYBgLampionH } from "./animations/LNYBgLampionH";
+import { LNYBgSparkH } from "./animations/LNYBgSparkH";
 import React from "react";
 import { Composition } from "remotion";
 import { LNYAngpao } from "./animations/LNYAngpao";
@@ -678,6 +682,46 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["04-ied-unta"] }}
+      />
+      <Composition
+        id="LNYBgAwan1H"
+        component={LNYBgAwan1H}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["03-lnybg-awan1_h"] }}
+      />
+      <Composition
+        id="LNYBgAwan2H"
+        component={LNYBgAwan2H}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["03-lnybg-awan2_h"] }}
+      />
+      <Composition
+        id="LNYBgLampionH"
+        component={LNYBgLampionH}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["03-lnybg-lampion_h"] }}
+      />
+      <Composition
+        id="LNYBgSparkH"
+        component={LNYBgSparkH}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["03-lnybg-spark_h"] }}
       />
     </>
   );

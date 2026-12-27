@@ -194,5 +194,5 @@ ${kidsLines.join("\n")}
 };
 `;
   writeFileSync(join(outDir, `${name}.tsx`), out);
-  console.log(`✓ src/svg/${name}.tsx  (${parts.length} bagian: ${parts.map((p) => camel(attrOf(p, "id"))).join(", ")})`);
+  console.log(`✓ src/svg/${name}.tsx  (${parts.length} bagian: ${parts.map(keyOf).join(", ")})`);
 }

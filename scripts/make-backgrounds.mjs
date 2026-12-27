@@ -41,6 +41,9 @@ const LNY_MAP = {
   "01-LNY-vasbunga": "krem",
 };
 
+// Latar Imlek landscape (03-lnybg-*): ornamen emas di atas palet LNY.
+const LNYBG_MAP = { awan1: "marun", awan2: "navy", lampion: "marun", spark: "hijau" };
+
 // Set Valentine (02-val-*): palet merah muda dan ungu.
 const VAL_BG = {
   plum: "radial-gradient(circle at 50% 46%, #6B2346 0%, #2B0D22 100%)",
@@ -101,6 +104,10 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) 
   const id = basename(file, ".svg");
   if (id.startsWith("01-LNY-")) {
     out[id] = LNY_PALETTES[LNY_MAP[id] ?? "navy"].background;
+    continue;
+  }
+  if (id.startsWith("03-lnybg-")) {
+    out[id] = LNY_PALETTES[LNYBG_MAP[id.slice(9).split("_")[0]] ?? "marun"].background;
     continue;
   }
   if (id.startsWith("02-val-")) {
