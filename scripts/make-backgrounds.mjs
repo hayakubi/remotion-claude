@@ -72,6 +72,11 @@ const VAL_MAP = {
   "02-val-penguin": "blush",
   "02-val-permen": "night",
   "02-val-pita": "night",
+  "05-val-bag": "night",
+  "05-val-buket": "night",
+  "05-val-burung": "night",
+  "05-val-cincin": "night",
+  "05-val-gembok": "night",
   "02-val-surat1": "plum",
   "02-val-surat2": "night",
   "02-val-toples": "plum",
@@ -110,7 +115,7 @@ for (const file of readdirSync(inDir).filter((f) => f.endsWith(".svg")).sort()) 
     out[id] = LNY_PALETTES[LNYBG_MAP[id.slice(9).split("_")[0]] ?? "marun"].background;
     continue;
   }
-  if (id.startsWith("02-val-")) {
+  if (/^0[25]-val-/.test(id)) {
     out[id] = VAL_BG[VAL_MAP[id] ?? "plum"];
     continue;
   }

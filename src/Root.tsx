@@ -48,6 +48,11 @@ import { VALPita } from "./animations/VALPita";
 import { VALSurat1 } from "./animations/VALSurat1";
 import { VALSurat2 } from "./animations/VALSurat2";
 import { VALToples } from "./animations/VALToples";
+import { VALBag } from "./animations/VALBag";
+import { VALBuket } from "./animations/VALBuket";
+import { VALBurung } from "./animations/VALBurung";
+import { VALCincin } from "./animations/VALCincin";
+import { VALGembok } from "./animations/VALGembok";
 import { LNYLampionPop } from "./animations/pop/LNYLampionPop";
 import { LNYAngpaoPop } from "./animations/pop/LNYAngpaoPop";
 import { LNYKantongPop } from "./animations/pop/LNYKantongPop";
@@ -512,6 +517,56 @@ export const RemotionRoot: React.FC = () => {
         width={LNY_WIDTH}
         height={HEIGHT}
         defaultProps={{ ...defaultProps, background: BACKGROUNDS["02-val-toples"] }}
+      />
+      <Composition
+        id="VALBag"
+        component={VALBag}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["05-val-bag"] }}
+      />
+      <Composition
+        id="VALBuket"
+        component={VALBuket}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["05-val-buket"] }}
+      />
+      <Composition
+        id="VALBurung"
+        component={VALBurung}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["05-val-burung"] }}
+      />
+      <Composition
+        id="VALCincin"
+        component={VALCincin}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["05-val-cincin"] }}
+      />
+      <Composition
+        id="VALGembok"
+        component={VALGembok}
+        durationInFrames={240} // 8 detik, loop
+        calculateMetadata={meta(240)}
+        fps={FPS}
+        width={LNY_WIDTH}
+        height={HEIGHT}
+        defaultProps={{ ...defaultProps, background: BACKGROUNDS["05-val-gembok"] }}
       />
       <Composition
         id="LNYLampionPop"

@@ -85,6 +85,11 @@ Animasi 4K landscape (3840x2160, 30 fps) berbasis [Remotion](https://www.remotio
 | `VALSurat1` | 8 dtk | ya | Amplop surat cinta melayang dan miring, hati besar dan kecil berdenyut bergantian, kilau bintang |
 | `VALSurat2` | 8 dtk | ya | Amplop melayang dan miring pelan, hati berdenyut, dua hati melayang sambil berputar, kilau bintang |
 | `VALToples` | 8 dtk | ya | Toples melayang dan bergoyang, tutup menempel, lima hati di dalam naik-turun bergantian, pita berayun, kilau bintang |
+| `VALBag` | 8 dtk | ya | Tas belanja hati melayang dan miring dari dasar, tali jinjing berayun dari lubang tali dengan sedikit tertinggal, hati putih berdenyut |
+| `VALBuket` | 8 dtk | ya | Buket hati melayang dan bergoyang, lima tangkai meliuk bergantian dari titik ikat, ekor pita berayun, loop pita bernapas |
+| `VALBurung` | 8 dtk | ya | Dua burung melayang bergantian dan saling menjauh-mendekat pelan, sayap mengepak 4x dari pangkalnya, hati di atas melayang dan berdenyut |
+| `VALCincin` | 8 dtk | ya | Dua cincin melayang bergantian dan miring tipis, hati permata di atasnya melayang, bergoyang, dan berdenyut |
+| `VALGembok` | 8 dtk | ya | Gembok hati melayang dan miring, gagang naik sedikit lalu menutup (klik) dari engsel kanan, kilau hati berkedip bergantian |
 | `IEDBulan` | 8 dtk | ya | Bulan sabit melayang dan mengayun, tiga bintang berkedip bergantian |
 | `IEDBulanbintang` | 8 dtk | ya | Bulan dan bintang gantung berayun seperti bandul, ayunan sekunder, bintang berputar pelan |
 | `IEDKetupat` | 8 dtk | ya | Ketupat melayang dan bergoyang, empat ujung daun berayun dengan jeda, badan bernapas |
