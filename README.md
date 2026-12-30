@@ -90,6 +90,9 @@ Animasi 4K landscape (3840x2160, 30 fps) berbasis [Remotion](https://www.remotio
 | `VALBurung` | 8 dtk | ya | Dua burung melayang bergantian dan saling menjauh-mendekat pelan, sayap mengepak 4x dari pangkalnya, hati di atas melayang dan berdenyut |
 | `VALCincin` | 8 dtk | ya | Dua cincin melayang bergantian dan miring tipis, hati permata di atasnya melayang, bergoyang, dan berdenyut |
 | `VALGembok` | 8 dtk | ya | Gembok hati melayang dan miring, gagang naik sedikit lalu menutup (klik) dari engsel kanan, kilau hati berkedip bergantian |
+| `VALHati` | 8 dtk | ya | Hati berpita melayang dan miring, berdetak dua kali per loop bersama pita, simpul pita bernapas, ekor pita berayun |
+| `VALKunci` | 8 dtk | ya | Kunci berkepala hati melayang dan miring dari tengahnya, kepala hati berdenyut tipis |
+| `VALPanah` | 8 dtk | ya | Panah ditarik ke belakang bersama tali (tali melengkung, lengan busur melentur) lalu kembali, busur melayang, ujung hati berdenyut |
 | `IEDBulan` | 8 dtk | ya | Bulan sabit melayang dan mengayun, tiga bintang berkedip bergantian |
 | `IEDBulanbintang` | 8 dtk | ya | Bulan dan bintang gantung berayun seperti bandul, ayunan sekunder, bintang berputar pelan |
 | `IEDKetupat` | 8 dtk | ya | Ketupat melayang dan bergoyang, empat ujung daun berayun dengan jeda, badan bernapas |

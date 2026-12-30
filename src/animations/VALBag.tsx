@@ -28,7 +28,7 @@ export const VALBag: React.FC<SceneProps> = ({ background }) => {
       {defs}
       <g transform={tf(540, 540, { sx: S, sy: S })}>
         <g transform={tf(620, 1000, { ty: hover, rotate: tilt })}>
-          <g transform={tf(523, 417, { rotate: handle })}>{nested.taliB}</g>
+          <g transform={tf(523, 417, { rotate: handle })}>{parts.taliB}</g>
           <g id="bag">
             {nested.bagB}
             {nested.bagSide}
